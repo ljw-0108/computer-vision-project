@@ -1,6 +1,6 @@
 # 검수 결과 — 축구 경기 영상 선수 추적 및 움직임 분석 발표자료
 
-- 대상 파일: `football_tracking_final.pptx` (본문 12장 + 부록 9장 = 21장), PDF 미리보기 `football_tracking_final.pdf`
+- 대상 파일: `football_tracking_final.pptx` (본문 12장 + 부록 4장 = 16장; 3차 수정에서 부록 C·D·E·G·H 삭제), PDF 미리보기 `football_tracking_final.pdf`
 - 근거 저장소: github.com/ljw-0108/computer-vision-project, `main` 커밋 `8248e4b` (2026-11-30 05:08 UTC), 이번 세션에서 클론해 직접 읽음
 - 직접 읽은 파일: `final-report.md`, `results/final/{comparison.csv, run_0~4/metrics.json·run.json, training_history.csv, training_plan.json, training_completed.json, training_audit.json, full_video_validation.json, submission_checks.json, full_videos/*/positions.csv, README.md}`, `experiments/manual-pilot/{dataset_summary.json, training_runs.json, verified-run.json, annotations.json(클립 메타), README.md}`, `docs/FINETUNING_PILOT.md`, `docs/GRAPH_GUIDE.md`, `assets/final/*` 전체 이미지, `demo_30s.mp4`(ffprobe)
 
@@ -12,7 +12,7 @@
 | ① 데이터 분할 수치 | 없음. train 6장/123, val 2장/40, test 10장/200 = `dataset_summary.json` | test 영상이 08fd33_0(Gladbach)임을 `annotations.json`으로 확인해 표기 | — |
 | ① 학습 설정 | 없음. epochs 20·실제 6·best 1, batch 2, AdamW, lr0 0.001, freeze 10, nbs 2, warmup 0, 갱신 18, 텐서 154 = `training_plan.json`·`training_completed.json`·`training_history.csv` | — | best epoch 1은 보고서·문서 기록 기준(results.csv에는 best 표시 열 없음, val mAP50 최대가 epoch 1인 것은 확인) |
 | ① 전체 영상 수치 | 없음. 750/750, 19,873/16,246/17,432행, 고유 ID 190/123/103, FPS 7.95/7.67/7.23 = `full_video_validation.json` | — | — |
-| ① 그래프 대상 확인 | `track_counts.png`가 어느 영상인지 보고서에 미표기 | `positions.csv` 프레임별 행 수(시작 19, 최대 28)와 대조해 08fd33_0로 표기(부록 D) | 그래프 생성 스크립트로 재생성해 확인한 것은 아님 |
+| ① 그래프 대상 확인 | `track_counts.png`가 어느 영상인지 보고서에 미표기 | `positions.csv` 프레임별 행 수(시작 19, 최대 28)와 대조해 08fd33_0임을 확인 | 3차 수정에서 해당 부록 슬라이드는 삭제(본문 메시지와 관계가 약함) |
 | ① 2,250 vs 10프레임 | 혼동 위험 | 11장 제목을 “기능 검증”으로, 3·7장을 “10프레임(0.4초)·관측 200개”로 분리 표기 | — |
 | ① FN/FP·탐지/추적 | 비교표 FPS(6.05 등)와 전체 영상 FPS(7.95 등)가 다른 실행 | 부록 A에 “10프레임 비교 실행 FPS, 11장과 다른 실행” 주석 | 반복 속도 벤치마크 아님 |
 | ① val/test | 학습 곡선 val mAP를 test로 오해할 위험 | 10장 캡션에 “val 2장 기록, test 성능 아님” 빨간 강조 | — |
@@ -22,20 +22,21 @@
 | ② 기능 완성 vs 성능 미달 | — | 12장 목표 달성도 표에서 “미달성 · FN·FP 악화”를 빨강으로 표시 | — |
 | ② 실패 원인 단정 | — | 10장: 원인 “(미검증)”, “분리 실험 안 함” 굵게 | — |
 | ② IDSW=0 해석 | — | 8장 전체를 이 메시지로 구성 (추적 TP 6, FN 194) | — |
-| ② 심판 분류기·SoccerNet | — | 6장 “별도 심판/기타 분류기 학습 안 함”, 부록 I·Q10 “SoccerNet/SportsMOT 조사만” | — |
+| ② 심판 분류기·SoccerNet | — | 6장 “별도 심판/기타 분류기 학습 안 함”, 부록 D(참고 문헌)·대본 Q10 “SoccerNet/SportsMOT 조사만” | — |
 | ② 테스트 22개 | (2차) 재실행 성공: `python -m pytest -q` → **22 passed in 6.13s** | 12장·Q10을 “11/30 재실행 확인”으로 수정, “소프트웨어 검증일 뿐” 유지 | 내부 문서의 13개(VALIDATION.md)·20개(11/25 FINETUNING_PILOT.md)는 테스트 추가 전 시점 기록으로 보임. 현재 정의는 함수 19개 + parametrize 확장 = 22개로 일치 |
 | ③ 렌더링: 제목·폰트 | 6개 제목이 2줄로 줄바꿈, 9장 제목이 본문 라벨과 근접 | 제목을 한 줄 결론형으로 축약, 24pt·좌측 정렬 통일. (2차) Malgun Gothic 자리에 더 넓은 Noto Sans CJK KR와 NanumGothic을 각각 대입해 21장 전부 재렌더 → 잘림·겹침 없음 | Malgun Gothic 자체는 사용권 문제로 설치 불가 — 실제 폭은 두 대체 폰트 사이일 것으로 보지만 정확히 같지는 않음 |
 | ③ 렌더링: 겹침 | 2장 피드백 ④ 카드가 하단 문단과 겹침, 11장 표와 캡션 겹침 | 2장 문단 y 이동, 11장 표 헤더 축약·캡션/영상 위치 조정 | — |
 | ③ 렌더링: 수치 줄바꿈 | 7장 “88.50% → 7.50%”가 2줄로 끊김 | 콜아웃 26pt로 조정 | — |
 | ③ 표 가독성 | 부록 A “fragment”, 부록 B “training_retained_verified”가 단어 중간에서 끊김 | “Frag.”로 축약, 열 너비 조정 | — |
-| ③ 이미지 가독성 | 오류 이미지 원본(960×1080, 상하 2단)은 발표 화면에서 라벨이 작음 | 9장은 탐지 단계 경기장 영역을 같은 범위로 확대 크롭, 원본은 부록 C | 저장소 그래프(PNG) 내부 글자(특히 11장 히트맵 축 숫자)는 원본 이미지 크기에 묶여 작음 |
+| ③ 이미지 가독성 | 오류 이미지 원본(960×1080, 상하 2단)은 발표 화면에서 라벨이 작음 | 9장은 탐지 단계 경기장 영역을 같은 범위로 확대 크롭 (원본 상하 2단 이미지 부록은 3차 수정에서 삭제) | 저장소 그래프(PNG) 내부 글자(특히 11장 히트맵 축 숫자)는 원본 이미지 크기에 묶여 작음 |
 | ③ 범례·단위 | 저장소 `model_comparison.png`에 색 범례가 없음, x라벨 “8s baseline” | 8장 오른쪽에 색-지표-단위 범례 카드, “8s baseline = YOLOv8s 비교” 주석 | — |
 | ③ 영상 정지 화면·삽입 구조 | (2차) poster가 JPEG 데이터인데 `.png`로 저장돼 형식 불일치 | 실제 PNG로 교체(재확인: PNG 1280×720). 영상은 `video/mp4` 형식 등록, `a:videoFile`·`p14:media` 관계 정상, H.264 High·yuv420p(PowerPoint 지원 형식) | 실제 PowerPoint에서 재생은 이 환경에 PowerPoint가 없어 확인 불가 |
+| ③ 부록 구성 | (3차) 사용자 요청 | 부록을 A 전체 지표, B 학습 실험 기록, C 영상 정지 화면, D 참고 문헌 4장으로 축소. 본문의 부록 참조(9장, 11장)를 새 번호로 수정 | 예상 질문은 슬라이드 대신 대본 파일로 대응 |
 | ④ 발표 시간 | 1차 노트 합계 약 3,100 음절 상당 → 9분 이상 예상 | 4·5·6·7·10·11·12장 노트 축약 | 현재 약 7~8분 추정(문자 수 기반, 실제 낭독 측정 아님). 시간이 빠듯하면 4·5장 노트를 한 문장씩 줄일 것 |
 | ④ 슬라이드-노트 일관성 | 노트·본문·표 수치를 교차 확인, 모순 없음 | — | — |
 | 기타 금지 사항 | “12월 7일” 표기 없음, mAP는 val 학습 곡선 설명에만 사용, km/h·미터는 ‘아님’ 문맥에서만 등장 | — | — |
 
-## 2. 예상 질문과 답변 (부록 G·H에도 수록)
+## 2. 예상 질문과 답변 (`presentation_script.md`에도 수록, 슬라이드에서는 제외)
 
 1. **학습 6장으로 파인튜닝이 의미가 있나요?** — 통계적으로 결론 내기엔 부족합니다. 그래서 “파인튜닝은 나쁘다”가 아니라 “이 소량 설정에서는 개선 근거를 얻지 못했다”로 한정했습니다. 다음 단계는 공개 GT 경기로 데이터를 늘리는 것입니다.
 2. **라벨을 믿을 수 있나요?** — YOLOv8s(입력 1280) 후보를 AI 도구가 원본과 대조·수정한 파일럿 라벨이라 공식 정답·독립 사람 검수가 아닙니다. 수정 내역은 `review_log.json`·`test_review_log.json`에 있고, 모델 후보에서 시작한 편향 가능성이 있습니다. 사람 2차 검수가 필요합니다.
@@ -61,5 +62,5 @@
 - **첫 3클래스 실험 원자료**: 저장소 전체 커밋 17개를 검색했지만 해당 test 지표 파일이 없음. `docs/FINETUNING_PILOT.md`와 보고서 문장으로만 확인됨(val 2장 결과는 `validation_all_variants.json`에 있음: FP 560, FN 0). 슬라이드에서는 부록 B에만 문서 기록으로 표시.
 - **모델 추론·학습 재실행**: 원본 영상과 가중치가 Git에 없는 `local/`에 있어 수치 재현은 하지 않음. 수치는 저장된 결과 파일과의 대조 결과임.
 - **박스 단위 라벨 정확성**: AI인 제가 다시 보는 것은 독립 검수가 될 수 없으므로 판단하지 않음.
-- **실제 PowerPoint 표시·영상 재생**: 이 환경에 PowerPoint가 없음. 발표 PC에서 11장 영상 재생을 한 번 확인할 것. 재생되지 않으면 부록 F의 정지 화면과 링크를 사용.
-- **발표 시간**: 노트 글자 수(한글 약 2,450음절) 기준 약 7~8분으로 추정. 실제 낭독 측정은 발표자가 직접 해야 함.
+- **실제 PowerPoint 표시·영상 재생**: 이 환경에 PowerPoint가 없음. 발표 PC에서 11장 영상 재생을 한 번 확인할 것. 재생되지 않으면 부록 C의 정지 화면과 링크를 사용.
+- **발표 시간**: 3차에서 2·6·12장 대본을 줄여 분당 360음절 기준 약 7분 30초(380음절이면 약 7분)로 추정. 실제 낭독 측정은 발표자가 직접 해야 함.
