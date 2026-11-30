@@ -1,0 +1,62 @@
+{
+  "status": "completed",
+  "model_id": "selected_detector",
+  "model_spec": {
+    "id": "selected_detector",
+    "weights": "/workspace/computer-vision-project/local/weights/yolo11s.pt",
+    "target_name": "person",
+    "pitch_filter": false
+  },
+  "weights_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "data_fingerprint": "8d36d1eb777b469877e9bea5dbb4120102a2f8bf69f32f4f85b3bd4db78f1aa8",
+  "split": "test",
+  "clips": [
+    "video"
+  ],
+  "common": {
+    "conf": 0.1,
+    "nms_iou": 0.7,
+    "imgsz": 640,
+    "device": "cpu",
+    "max_det": 300,
+    "threads": 2,
+    "tracker": "bytetrack",
+    "tracker_frame_rate": 30
+  },
+  "tracker_config": {
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "warnings": [],
+  "implementation_sha256": "d56ed79f9f8339c849b2e77769fa03c0c059d5a1deb6e2675862735fb034358a",
+  "versions": {
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "ultralytics": "8.3.221",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "python": "3.12.14",
+  "frame_count": 750,
+  "model_parameters": 9443760,
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cuda": false
+  },
+  "detector_tracker_seconds": 94.3519888979572,
+  "end_to_end_seconds": 117.68388504299946,
+  "artifacts": {
+    "detections.csv": "d3d2da9c7069b3ee7f49203488c8a1f1b7752d5faac0bbe45522b9983ec2911e",
+    "tracks.csv": "7d6a811faa4868fa08295ba1a1a8a5b154561c5ba26afd29274af668ff52926e",
+    "raw_detections.csv": "d3d2da9c7069b3ee7f49203488c8a1f1b7752d5faac0bbe45522b9983ec2911e",
+    "timing.csv": "ab2d63c71e65a4a4f9813baf7319b676521b74f2b120bd1a8998a093dc87ec12"
+  },
+  "comparison_key": "407bec217e9fe328bd31ba63b393b3606a28fe4744ecde96d47b76d14cbac922"
+}

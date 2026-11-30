@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local final-project data, models and experiment artifacts (never ground truth by default)
+/local/

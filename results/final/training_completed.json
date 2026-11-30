@@ -1,0 +1,8 @@
+{
+  "best": "/workspace/computer-vision-project/local/manual-pilot/training_retained_verified/fit/weights/best.pt",
+  "sha256": "1e708b83e5c70385e1c410b4fb6f4f9df9d3fed72995c9f565bfd68227f2061d",
+  "dataset_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+  "optimizer_updates": 18,
+  "changed_matching_parameter_tensors": 154,
+  "status": "verified"
+}

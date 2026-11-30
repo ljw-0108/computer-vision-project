@@ -1,0 +1,9 @@
+{
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "total_frames": 750
+  },
+  "accuracy_evaluated": false
+}

@@ -1,0 +1,65 @@
+{
+  "status": "completed",
+  "model_id": "yolov8s_comparison",
+  "model_spec": {
+    "id": "yolov8s_comparison",
+    "weights": "../../local/weights/yolov8s.pt",
+    "target_name": "person",
+    "pitch_filter": false
+  },
+  "weights_sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+  "data_fingerprint": "948d3bcc0f0674b5b528411032debebdaa7e4d3e15e876a1632cb3f7cb468dbf",
+  "split": "test",
+  "clips": [
+    "gladbach_test"
+  ],
+  "common": {
+    "conf": 0.1,
+    "nms_iou": 0.7,
+    "imgsz": 640,
+    "device": "cpu",
+    "max_det": 300,
+    "threads": 2,
+    "tracker": "bytetrack",
+    "tracker_frame_rate": 30
+  },
+  "tracker_config": {
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "warnings": [
+    "stuttgart_train / stuttgart_val: same source, temporal pilot only",
+    "cologne_train / cologne_val: same source, temporal pilot only"
+  ],
+  "implementation_sha256": "d56ed79f9f8339c849b2e77769fa03c0c059d5a1deb6e2675862735fb034358a",
+  "versions": {
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "ultralytics": "8.3.221",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "python": "3.12.14",
+  "frame_count": 10,
+  "model_parameters": 11156544,
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cuda": false
+  },
+  "detector_tracker_seconds": 1.518100012006471,
+  "end_to_end_seconds": 2.0847606579991407,
+  "artifacts": {
+    "detections.csv": "0865587655feb8cabf36885094a63c6edcac72797cbbb70a80680ef692c25b8b",
+    "tracks.csv": "6f53b6f8a2a30bbffa5e3739ea8e8ea0b238289e02c8a9a1a43b815073960ef6",
+    "raw_detections.csv": "0865587655feb8cabf36885094a63c6edcac72797cbbb70a80680ef692c25b8b",
+    "timing.csv": "2b71757cd75585d3511594a2e02186fab4c5cde5a7e59736d8f75db043fe628a"
+  },
+  "comparison_key": "8a574683272f8fd5f35e68af071878a92f38bc1a0ce15e74f5ea80f48b2877e3"
+}

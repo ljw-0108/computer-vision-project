@@ -1,0 +1,20 @@
+{
+  "train": {
+    "frames": 6,
+    "player_boxes": 123,
+    "referee_boxes": 18,
+    "other_boxes": 54
+  },
+  "val": {
+    "frames": 2,
+    "player_boxes": 40,
+    "referee_boxes": 5,
+    "other_boxes": 16
+  },
+  "test": {
+    "frames": 10,
+    "player_boxes": 200,
+    "referee_boxes": 30,
+    "other_boxes": 42
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "common": {
+    "conf": 0.1,
+    "nms_iou": 0.7,
+    "imgsz": 640,
+    "device": "cpu",
+    "max_det": 300,
+    "threads": 2,
+    "tracker": "bytetrack",
+    "tracker_frame_rate": 30
+  },
+  "models": [
+    {
+      "id": "yolo11s_baseline",
+      "weights": "../../local/weights/yolo11s.pt",
+      "target_name": "person",
+      "pitch_filter": false
+    },
+    {
+      "id": "yolov8s_comparison",
+      "weights": "../../local/weights/yolov8s.pt",
+      "target_name": "person",
+      "pitch_filter": false
+    },
+    {
+      "id": "yolo11s_pitch",
+      "weights": "../../local/weights/yolo11s.pt",
+      "target_name": "person",
+      "pitch_filter": true
+    },
+    {
+      "id": "yolo11s_finetuned",
+      "weights": "../../local/manual-pilot/training/fit/weights/best.pt",
+      "target_name": "player",
+      "pitch_filter": false
+    },
+    {
+      "id": "yolo11s_finetuned_pitch",
+      "weights": "../../local/manual-pilot/training/fit/weights/best.pt",
+      "target_name": "player",
+      "pitch_filter": true
+    },
+    {
+      "id": "yolo11s_finetuned_stable_lr",
+      "weights": "../../local/manual-pilot/training_stable_lr/fit/weights/best.pt",
+      "target_name": "player",
+      "pitch_filter": false
+    },
+    {
+      "id": "yolo11s_retained_head",
+      "weights": "../../local/manual-pilot/training_retained_head/fit/weights/best.pt",
+      "target_name": "player",
+      "pitch_filter": false
+    },
+    {
+      "id": "yolo11s_retained_head_pitch",
+      "weights": "../../local/manual-pilot/training_retained_head/fit/weights/best.pt",
+      "target_name": "player",
+      "pitch_filter": true
+    }
+  ]
+}

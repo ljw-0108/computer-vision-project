@@ -1,0 +1,83 @@
+{
+  "detection": {
+    "total": {
+      "tp": 177,
+      "fp": 52,
+      "fn": 23,
+      "gt": 200,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 0,
+      "referee_fp": 5,
+      "other_fp": 27,
+      "small_gt": 200,
+      "small_fn": 23,
+      "precision": 0.7729257641921398,
+      "recall": 0.885,
+      "fn_rate": 0.115
+    },
+    "per_clip": {
+      "gladbach_test": {
+        "tp": 177,
+        "fp": 52,
+        "fn": 23,
+        "gt": 200,
+        "ignored_predictions": 0,
+        "id_switches": 0,
+        "fragments": 0,
+        "referee_fp": 5,
+        "other_fp": 27,
+        "small_gt": 200,
+        "small_fn": 23,
+        "precision": 0.7729257641921398,
+        "recall": 0.885
+      }
+    }
+  },
+  "tracking": {
+    "total": {
+      "tp": 138,
+      "fp": 30,
+      "fn": 62,
+      "gt": 200,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 4,
+      "referee_fp": 0,
+      "other_fp": 20,
+      "small_gt": 200,
+      "small_fn": 62,
+      "precision": 0.8214285714285714,
+      "recall": 0.69,
+      "fn_rate": 0.31
+    },
+    "per_clip": {
+      "gladbach_test": {
+        "tp": 138,
+        "fp": 30,
+        "fn": 62,
+        "gt": 200,
+        "ignored_predictions": 0,
+        "id_switches": 0,
+        "fragments": 4,
+        "referee_fp": 0,
+        "other_fp": 20,
+        "small_gt": 200,
+        "small_fn": 62,
+        "precision": 0.8214285714285714,
+        "recall": 0.69
+      }
+    }
+  },
+  "model_id": "yolo11s_baseline",
+  "input_fingerprint": "948d3bcc0f0674b5b528411032debebdaa7e4d3e15e876a1632cb3f7cb468dbf",
+  "annotation_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+  "iou_threshold": 0.5,
+  "warnings": [
+    "stuttgart_train / stuttgart_val: same source, temporal pilot only",
+    "cologne_train / cologne_val: same source, temporal pilot only"
+  ],
+  "protocol": "IoU one-to-one; tracking continuity; IDSW against last matched ID within clip, including misses",
+  "note": "These are fixed-threshold small-sample metrics, not mAP, HOTA or IDF1.",
+  "detector_tracker_fps": 6.052154805959461
+}

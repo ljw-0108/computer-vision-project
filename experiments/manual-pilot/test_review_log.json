@@ -1,0 +1,351 @@
+[
+  {
+    "clip": "gladbach_test",
+    "frame": 0,
+    "corrections": {
+      "refs": [
+        20,
+        23,
+        26
+      ],
+      "other": [
+        7,
+        9,
+        25
+      ],
+      "drop": [],
+      "edits": {
+        "19": [
+          865,
+          397,
+          897,
+          445
+        ]
+      }
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 1,
+    "corrections": {
+      "refs": [
+        14,
+        22,
+        26
+      ],
+      "other": [
+        7,
+        8,
+        24
+      ],
+      "drop": [],
+      "edits": {
+        "17": [
+          866,
+          397,
+          897,
+          444
+        ]
+      }
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 2,
+    "corrections": {
+      "refs": [
+        21,
+        23
+      ],
+      "other": [
+        11,
+        12,
+        25,
+        27
+      ],
+      "drop": [
+        26
+      ],
+      "edits": {
+        "18": [
+          867,
+          396,
+          898,
+          443
+        ]
+      },
+      "add": [
+        [
+          "referee",
+          [
+            868,
+            423,
+            885,
+            458
+          ]
+        ]
+      ]
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 3,
+    "corrections": {
+      "refs": [
+        17,
+        23,
+        25
+      ],
+      "other": [
+        11,
+        14,
+        26,
+        29
+      ],
+      "drop": [
+        22,
+        28
+      ],
+      "edits": {
+        "21": [
+          866,
+          395,
+          896,
+          440
+        ],
+        "27": [
+          1214,
+          462,
+          1242,
+          516
+        ]
+      }
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 4,
+    "corrections": {
+      "refs": [
+        21,
+        23,
+        25
+      ],
+      "other": [
+        7,
+        14,
+        24,
+        26,
+        29,
+        30
+      ],
+      "drop": [
+        20,
+        27
+      ],
+      "edits": {
+        "28": [
+          1214,
+          461,
+          1240,
+          514
+        ]
+      },
+      "add": [
+        [
+          "player",
+          [
+            865,
+            393,
+            883,
+            424
+          ]
+        ]
+      ]
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 5,
+    "corrections": {
+      "refs": [
+        20,
+        22,
+        24
+      ],
+      "other": [
+        9,
+        15,
+        25,
+        29,
+        30
+      ],
+      "drop": [
+        16,
+        28
+      ],
+      "edits": {
+        "26": [
+          1213,
+          461,
+          1240,
+          513
+        ]
+      }
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 6,
+    "corrections": {
+      "refs": [
+        10,
+        23,
+        24
+      ],
+      "other": [
+        12,
+        15,
+        25,
+        28,
+        29,
+        30
+      ],
+      "drop": [
+        16
+      ],
+      "edits": {
+        "26": [
+          1212,
+          461,
+          1239,
+          512
+        ]
+      }
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 7,
+    "corrections": {
+      "refs": [
+        10,
+        24,
+        25
+      ],
+      "other": [
+        12,
+        18,
+        27,
+        28,
+        29
+      ],
+      "drop": [
+        16
+      ],
+      "edits": {
+        "20": [
+          1211,
+          460,
+          1239,
+          512
+        ]
+      }
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 8,
+    "corrections": {
+      "refs": [
+        17,
+        20,
+        22
+      ],
+      "other": [
+        7,
+        11,
+        26
+      ],
+      "drop": [
+        15
+      ],
+      "edits": {
+        "24": [
+          1211,
+          460,
+          1239,
+          511
+        ]
+      }
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  },
+  {
+    "clip": "gladbach_test",
+    "frame": 9,
+    "corrections": {
+      "refs": [
+        18,
+        21,
+        24
+      ],
+      "other": [
+        6,
+        8,
+        25
+      ],
+      "drop": [
+        9
+      ],
+      "edits": {
+        "17": [
+          1210,
+          460,
+          1239,
+          511
+        ]
+      },
+      "add": [
+        [
+          "player",
+          [
+            856,
+            388,
+            876,
+            423
+          ]
+        ]
+      ]
+    },
+    "reviewed": true,
+    "reviewer": "Codex visual inspection",
+    "independent_human_review": false
+  }
+]

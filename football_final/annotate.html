@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>축구 선수 수동 라벨 검수</title>
+<style>
+body{font:16px system-ui;background:#eef1f4;color:#142533;margin:20px auto;max-width:1400px;padding:0 16px}h1{font-size:24px}button,input,select{font:inherit;padding:6px;margin:4px}button{cursor:pointer}canvas{width:100%;height:auto;background:#222;touch-action:none;cursor:crosshair}section{background:white;padding:14px;margin:12px 0;border-radius:8px}.toolbar{display:flex;align-items:center;flex-wrap:wrap}#objects{max-height:230px;overflow:auto}.obj{border-bottom:1px solid #ddd;padding:3px}#status{white-space:pre-wrap;color:#922}p{line-height:1.5}.tag{font-weight:bold;color:#086653}
+</style>
+<h1>선수 박스·실제 인물 ID 라벨링</h1>
+<p>모델 예측은 정답이 아닙니다. 원본 프레임을 보고 모든 평가 대상 선수를 표시하세요. ID는 등번호가 아니라 <b>이 클립 안에서 같은 실제 인물</b>을 뜻합니다. 심판·경기장 밖 인물은 별도 역할로, 판단 불가 영역은 ignore로 표시합니다. 화면 밖 인물은 표시하지 않습니다.</p>
+<section>
+<label>① dataset.json <input id="manifest" type="file" accept=".json"></label>
+<label>② 이미지가 포함된 데이터 폴더 <input id="files" type="file" webkitdirectory multiple></label>
+<button id="download">③ 검수 JSON 내보내기</button>
+<p>이 HTML은 오프라인에서 동작합니다. 파일은 서버로 전송하지 않습니다. 내보낸 JSON을 원본 dataset.json 대신 저장한 뒤 명령줄 검증을 실행하세요. 폴더를 선택해도 파일을 수정하지 않습니다.</p>
+</section>
+<section class="toolbar">
+<label>클립 <select id="clips"></select></label><button id="prev">이전</button><input id="index" type="number" min="0" value="0" style="width:85px"><button id="go">이동</button><button id="next">다음</button><span id="info"></span>
+</section>
+<section>
+<div class="toolbar"><label>새 박스 역할 <select id="role"><option>player</option><option>referee</option><option>other</option><option>ignore</option></select></label><label>실제 인물 ID <input id="gid" type="number" min="1" value="1" style="width:80px"></label><button id="copy">이전 프레임 박스 복사 (수정 필요)</button></div>
+<p>그림 위에서 드래그해 박스를 추가합니다. 복사한 박스도 현재 프레임에 맞게 지우고 다시 그려 검수해야 합니다. player: 초록, referee: 주황, other: 보라, ignore: 회색.</p>
+<canvas id="canvas" width="960" height="540"></canvas>
+<div id="objects"></div>
+<label><input id="confirmed" type="checkbox">현재 프레임의 모든 보이는 선수, 역할, 박스와 ID를 직접 확인했습니다.</label><button id="review">현재 프레임 검수 완료</button><span id="reviewState" class="tag"></span>
+<div id="status" role="status"></div>
+</section>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), colors={player:'#00a050',referee:'#ff8b00',other:'#a658dc',ignore:'#888'};
+let data=null, fileName='dataset.json', files=[], ci=0, fi=0, image=null, origin=null, serial=0;
+const clip=()=>data.clips[ci], frame=()=>clip().frames[fi];
+function fail(e){$('status').textContent=String(e.message||e);}
+function dirty(){frame().reviewed=false;$('confirmed').checked=false;updateState();}
+function updateState(){$('reviewState').textContent=frame().reviewed?'검수 완료':'미검수';$('info').textContent=`${fi+1}/${clip().frames.length} | 원본 frame=${frame().frame} | ${clip().split} | ${clip().frames.filter(f=>f.reviewed).length} 검수`;$('index').value=fi;}
+function draw(drag){const c=$('canvas'),x=c.getContext('2d');x.clearRect(0,0,c.width,c.height);if(image)x.drawImage(image,0,0);if(!data)return;
+ frame().objects.forEach(o=>{x.strokeStyle=colors[o.role];x.lineWidth=3;const [a,b,z,w]=o.bbox;x.strokeRect(a,b,z-a,w-b);x.font='18px sans-serif';x.fillStyle=colors[o.role];x.fillText(`${o.role} ${o.id??''}`,a,Math.max(18,b-5));});
+ if(drag){x.strokeStyle='#ff0040';x.strokeRect(origin.x,origin.y,drag.x-origin.x,drag.y-origin.y);}}
+function renderObjects(){const target=$('objects');target.replaceChildren();frame().objects.forEach((o,i)=>{const row=document.createElement('div');row.className='obj';const role=document.createElement('select');Object.keys(colors).forEach(r=>{const op=document.createElement('option');op.value=r;op.textContent=r;role.append(op);});role.value=o.role;const id=document.createElement('input');id.type='number';id.min=1;id.value=o.id??'';id.style.width='80px';role.onchange=()=>{o.role=role.value;o.id=o.role==='player'?Number(id.value||1):null;dirty();draw();};id.onchange=()=>{o.id=o.role==='player'?Number(id.value):null;dirty();draw();};const coords=document.createElement('span');coords.textContent=' '+o.bbox.map(v=>Math.round(v)).join(', ')+' px ';const del=document.createElement('button');del.textContent='삭제';del.onclick=()=>{frame().objects.splice(i,1);dirty();renderObjects();draw();};row.append(role,id,coords,del);target.append(row);});}
+async function show(){if(!data)return;const token=++serial;fi=Math.max(0,Math.min(fi,clip().frames.length-1));image=null;origin=null;$('confirmed').checked=false;$('status').textContent='';updateState();renderObjects();const c=$('canvas');c.width=clip().width;c.height=clip().height;draw();
+ const entry=frame(), wanted=entry.image.replaceAll('\\','/');const matches=files.filter(f=>f.webkitRelativePath===wanted||f.webkitRelativePath.endsWith('/'+wanted));
+ if(matches.length!==1){fail(`이미지 ${wanted}: 폴더 선택을 확인하세요 (${matches.length}개 일치)`);return;}
+ const url=URL.createObjectURL(matches[0]);const img=new Image();img.onload=()=>{URL.revokeObjectURL(url);if(serial!==token)return;if(img.naturalWidth!==clip().width||img.naturalHeight!==clip().height){fail('이미지 크기가 manifest와 다릅니다.');return;}image=img;draw();};img.onerror=()=>{URL.revokeObjectURL(url);fail('이미지를 열 수 없습니다.');};img.src=url;}
+$('manifest').onchange=async e=>{try{const f=e.target.files[0];data=JSON.parse(await f.text());if(data.schema_version!==1||!data.clips?.length)throw Error('잘못된 manifest');fileName=f.name;ci=0;fi=0;$('clips').replaceChildren();data.clips.forEach((c,i)=>{const op=document.createElement('option');op.value=i;op.textContent=`${c.id} (${c.split})`;$('clips').append(op);});await show();}catch(e){data=null;fail(e);}};
+$('files').onchange=e=>{files=[...e.target.files];show();};$('clips').onchange=e=>{ci=Number(e.target.value);fi=0;show();};$('prev').onclick=()=>{fi--;show();};$('next').onclick=()=>{fi++;show();};$('go').onclick=()=>{fi=Number($('index').value)||0;show();};
+function point(e){const r=$('canvas').getBoundingClientRect();return {x:Math.max(0,Math.min($('canvas').width,(e.clientX-r.left)*$('canvas').width/r.width)),y:Math.max(0,Math.min($('canvas').height,(e.clientY-r.top)*$('canvas').height/r.height))};}
+$('canvas').onpointerdown=e=>{if(!data||!image)return;origin=point(e);$('canvas').setPointerCapture(e.pointerId);};$('canvas').onpointermove=e=>{if(origin)draw(point(e));};$('canvas').onpointercancel=()=>{origin=null;draw();};$('canvas').onpointerup=e=>{if(!origin)return;const end=point(e),box=[Math.min(origin.x,end.x),Math.min(origin.y,end.y),Math.max(origin.x,end.x),Math.max(origin.y,end.y)];origin=null;if(box[2]-box[0]>=2&&box[3]-box[1]>=2){const role=$('role').value;frame().objects.push({role,id:role==='player'?Number($('gid').value):null,bbox:box});dirty();renderObjects();}draw();};
+$('copy').onclick=()=>{if(!data||fi===0)return;if(frame().objects.length&&!confirm('현재 박스를 이전 프레임 박스로 바꿀까요?'))return;frame().objects=JSON.parse(JSON.stringify(clip().frames[fi-1].objects));dirty();renderObjects();draw();};
+$('review').onclick=()=>{try{if(!data||!image)throw Error('먼저 이미지와 manifest를 여세요.');if(!$('confirmed').checked)throw Error('직접 확인 체크가 필요합니다.');const ids=frame().objects.filter(o=>o.role==='player').map(o=>o.id);if(ids.some(v=>!Number.isInteger(v)||v<1)||new Set(ids).size!==ids.length)throw Error('player ID는 양의 정수이고 프레임 안에서 중복되면 안 됩니다.');frame().reviewed=true;updateState();$('status').textContent='';}catch(e){fail(e);}};
+$('download').onclick=()=>{if(!data)return;const blob=new Blob([JSON.stringify(data,null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=fileName;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+</script></html>

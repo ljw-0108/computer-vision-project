@@ -1,0 +1,7 @@
+{
+  "checked_train_val_boxes": 256,
+  "all_normalized_boxes_match_reviewed_source": true,
+  "test_exported": false,
+  "annotation_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+  "training_annotation_note": "Sparse train frames contain detection labels; their per-frame proposal IDs are not identity ground truth. Only dense test clip has reviewed persistent identities."
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "source": "local/acquisition/0bfacc_0.mp4",
+    "status": "completed",
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "total_frames": 750
+    },
+    "processed_frames": 750,
+    "returned_track_rows": 19873,
+    "unique_predicted_ids": 190,
+    "selected_predicted_id": 1,
+    "processing_fps": 7.948958032152708,
+    "model_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+    "common": {
+      "conf": 0.1,
+      "nms_iou": 0.7,
+      "imgsz": 640,
+      "device": "cpu",
+      "max_det": 300,
+      "threads": 2,
+      "tracker": "bytetrack",
+      "tracker_frame_rate": 30
+    },
+    "accuracy_evaluated": false,
+    "reviewed_ground_truth": false,
+    "note": "Outputs are person/player candidates. Counts and gaps are not accuracy or ID switches. Selected identity is unverified; coordinates include camera motion.",
+    "source_id": "0bfacc_0",
+    "validation_date_kst": "2026-11-30"
+  },
+  {
+    "source": "local/acquisition/2e57b9_0.mp4",
+    "status": "completed",
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "total_frames": 750
+    },
+    "processed_frames": 750,
+    "returned_track_rows": 16246,
+    "unique_predicted_ids": 123,
+    "selected_predicted_id": 3,
+    "processing_fps": 7.673465037792175,
+    "model_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+    "common": {
+      "conf": 0.1,
+      "nms_iou": 0.7,
+      "imgsz": 640,
+      "device": "cpu",
+      "max_det": 300,
+      "threads": 2,
+      "tracker": "bytetrack",
+      "tracker_frame_rate": 30
+    },
+    "accuracy_evaluated": false,
+    "reviewed_ground_truth": false,
+    "note": "Outputs are person/player candidates. Counts and gaps are not accuracy or ID switches. Selected identity is unverified; coordinates include camera motion.",
+    "source_id": "2e57b9_0",
+    "validation_date_kst": "2026-11-30"
+  },
+  {
+    "source": "local/acquisition/08fd33_0.mp4",
+    "status": "completed",
+    "video": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "total_frames": 750
+    },
+    "processed_frames": 750,
+    "returned_track_rows": 17432,
+    "unique_predicted_ids": 103,
+    "selected_predicted_id": 6,
+    "processing_fps": 7.233479918268056,
+    "model_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+    "common": {
+      "conf": 0.1,
+      "nms_iou": 0.7,
+      "imgsz": 640,
+      "device": "cpu",
+      "max_det": 300,
+      "threads": 2,
+      "tracker": "bytetrack",
+      "tracker_frame_rate": 30
+    },
+    "accuracy_evaluated": false,
+    "reviewed_ground_truth": false,
+    "note": "Outputs are person/player candidates. Counts and gaps are not accuracy or ID switches. Selected identity is unverified; coordinates include camera motion.",
+    "source_id": "08fd33_0",
+    "validation_date_kst": "2026-11-30"
+  }
+]

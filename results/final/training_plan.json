@@ -1,0 +1,33 @@
+{
+  "weights_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "dataset_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+  "settings": {
+    "data": "/workspace/computer-vision-project/local/manual-pilot/training_retained_verified/dataset/data.yaml",
+    "epochs": 20,
+    "imgsz": 640,
+    "batch": 2,
+    "device": "cpu",
+    "workers": 0,
+    "seed": 42,
+    "deterministic": true,
+    "freeze": 10,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "patience": 5,
+    "mosaic": 0.0,
+    "mixup": 0.0,
+    "fliplr": 0.5,
+    "amp": false,
+    "pretrained": true,
+    "warmup_epochs": 0.0,
+    "warmup_bias_lr": 0.001,
+    "nbs": 2,
+    "project": "/workspace/computer-vision-project/local/manual-pilot/training_retained_verified",
+    "name": "fit",
+    "exist_ok": false,
+    "plots": true,
+    "save": true
+  },
+  "head_mode": "coco-player",
+  "note": "Only train/val labels exported; held-out test is not used for model selection."
+}

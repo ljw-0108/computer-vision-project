@@ -1,0 +1,83 @@
+{
+  "detection": {
+    "total": {
+      "tp": 15,
+      "fp": 635,
+      "fn": 185,
+      "gt": 200,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 0,
+      "referee_fp": 0,
+      "other_fp": 0,
+      "small_gt": 200,
+      "small_fn": 185,
+      "precision": 0.023076923076923078,
+      "recall": 0.075,
+      "fn_rate": 0.925
+    },
+    "per_clip": {
+      "gladbach_test": {
+        "tp": 15,
+        "fp": 635,
+        "fn": 185,
+        "gt": 200,
+        "ignored_predictions": 0,
+        "id_switches": 0,
+        "fragments": 0,
+        "referee_fp": 0,
+        "other_fp": 0,
+        "small_gt": 200,
+        "small_fn": 185,
+        "precision": 0.023076923076923078,
+        "recall": 0.075
+      }
+    }
+  },
+  "tracking": {
+    "total": {
+      "tp": 6,
+      "fp": 197,
+      "fn": 194,
+      "gt": 200,
+      "ignored_predictions": 0,
+      "id_switches": 0,
+      "fragments": 1,
+      "referee_fp": 0,
+      "other_fp": 0,
+      "small_gt": 200,
+      "small_fn": 194,
+      "precision": 0.029556650246305417,
+      "recall": 0.03,
+      "fn_rate": 0.97
+    },
+    "per_clip": {
+      "gladbach_test": {
+        "tp": 6,
+        "fp": 197,
+        "fn": 194,
+        "gt": 200,
+        "ignored_predictions": 0,
+        "id_switches": 0,
+        "fragments": 1,
+        "referee_fp": 0,
+        "other_fp": 0,
+        "small_gt": 200,
+        "small_fn": 194,
+        "precision": 0.029556650246305417,
+        "recall": 0.03
+      }
+    }
+  },
+  "model_id": "yolo11s_verified_finetune_pitch",
+  "input_fingerprint": "948d3bcc0f0674b5b528411032debebdaa7e4d3e15e876a1632cb3f7cb468dbf",
+  "annotation_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+  "iou_threshold": 0.5,
+  "warnings": [
+    "stuttgart_train / stuttgart_val: same source, temporal pilot only",
+    "cologne_train / cologne_val: same source, temporal pilot only"
+  ],
+  "protocol": "IoU one-to-one; tracking continuity; IDSW against last matched ID within clip, including misses",
+  "note": "These are fixed-threshold small-sample metrics, not mAP, HOTA or IDF1.",
+  "detector_tracker_fps": 5.975888447034225
+}

@@ -1,0 +1,51 @@
+{
+  "videos": [
+    {
+      "name": "0bfacc_0",
+      "url": "https://drive.google.com/uc?export=download&id=12TqauVZ9tLAv8kWxTTBFWtgt2hNQ4_ZF",
+      "kind": "unlabelled_raw_video",
+      "status": "downloaded",
+      "media": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 750
+      },
+      "sha256": "43d342c78fbb40e522f48ab378fbee83b5b880d35c056836e0d493ec2b15ee51",
+      "path": "/workspace/computer-vision-project/local/acquisition/0bfacc_0.mp4",
+      "labels_available": false
+    },
+    {
+      "name": "2e57b9_0",
+      "url": "https://drive.google.com/uc?export=download&id=19PGw55V8aA6GZu5-Aac5_9mCy3fNxmEf",
+      "kind": "unlabelled_raw_video",
+      "status": "downloaded",
+      "media": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 750
+      },
+      "sha256": "7788719b32b944e42d8f1024fb4802f681bc2053d6301218a5bff6705b549f96",
+      "path": "/workspace/computer-vision-project/local/acquisition/2e57b9_0.mp4",
+      "labels_available": false
+    },
+    {
+      "name": "08fd33_0",
+      "url": "https://drive.google.com/uc?export=download&id=1OG8K6wqUw9t7lp9ms1M48DxRhwTYciK-",
+      "kind": "unlabelled_raw_video",
+      "status": "downloaded",
+      "media": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 25.0,
+        "frames": 750
+      },
+      "sha256": "07886454cec2e859edb69b1bef5a3013fed54b887d9b8c5d563619bb511c1766",
+      "path": "/workspace/computer-vision-project/local/acquisition/08fd33_0.mp4",
+      "labels_available": false
+    }
+  ],
+  "dataset_annotation_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+  "review_scope": "assistant visually reviewed model-assisted pilot annotations; not benchmark or independent human GT"
+}

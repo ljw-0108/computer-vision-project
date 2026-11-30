@@ -1,0 +1,65 @@
+{
+  "status": "completed",
+  "model_id": "yolo11s_baseline",
+  "model_spec": {
+    "id": "yolo11s_baseline",
+    "weights": "../../local/weights/yolo11s.pt",
+    "target_name": "person",
+    "pitch_filter": false
+  },
+  "weights_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "data_fingerprint": "948d3bcc0f0674b5b528411032debebdaa7e4d3e15e876a1632cb3f7cb468dbf",
+  "split": "test",
+  "clips": [
+    "gladbach_test"
+  ],
+  "common": {
+    "conf": 0.1,
+    "nms_iou": 0.7,
+    "imgsz": 640,
+    "device": "cpu",
+    "max_det": 300,
+    "threads": 2,
+    "tracker": "bytetrack",
+    "tracker_frame_rate": 30
+  },
+  "tracker_config": {
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "warnings": [
+    "stuttgart_train / stuttgart_val: same source, temporal pilot only",
+    "cologne_train / cologne_val: same source, temporal pilot only"
+  ],
+  "implementation_sha256": "d56ed79f9f8339c849b2e77769fa03c0c059d5a1deb6e2675862735fb034358a",
+  "versions": {
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "ultralytics": "8.3.221",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "python": "3.12.14",
+  "frame_count": 10,
+  "model_parameters": 9443760,
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cuda": false
+  },
+  "detector_tracker_seconds": 1.6523040669999318,
+  "end_to_end_seconds": 2.4346319710020907,
+  "artifacts": {
+    "detections.csv": "0a9138fe2ad4d994fe758cf577f1385158200be802d85a3331d4c6a52114f1cb",
+    "tracks.csv": "f12f4d1bb26318fdf8bbc2a4fa594f703ba35201124c5a52af64ce635ea06baa",
+    "raw_detections.csv": "0a9138fe2ad4d994fe758cf577f1385158200be802d85a3331d4c6a52114f1cb",
+    "timing.csv": "aae4ecd3827b1895dc02991f8f3ad9305e3d98d9cb778d83511a1f2fe95d4f66"
+  },
+  "comparison_key": "8a574683272f8fd5f35e68af071878a92f38bc1a0ce15e74f5ea80f48b2877e3"
+}

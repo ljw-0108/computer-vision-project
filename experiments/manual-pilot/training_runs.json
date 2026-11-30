@@ -1,0 +1,63 @@
+[
+  {
+    "run": "training",
+    "epochs_completed": 9,
+    "nbs": 64,
+    "warmup_epochs": 3.0,
+    "head_classes": 3,
+    "completed_metadata": {
+      "best": "/workspace/computer-vision-project/local/manual-pilot/training/fit/weights/best.pt",
+      "sha256": "1103c39f2cacf989268e54924d73a3b1969dfebbeb2b899805efce4195a3108e",
+      "dataset_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82"
+    }
+  },
+  {
+    "run": "training_stable_lr",
+    "epochs_completed": 6,
+    "nbs": 64,
+    "warmup_epochs": 0.0,
+    "head_classes": 3,
+    "completed_metadata": {
+      "best": "/workspace/computer-vision-project/local/manual-pilot/training_stable_lr/fit/weights/best.pt",
+      "sha256": "d7fb311770cfeefe7d0a45ad7ce0b6cd0b860060b1e7cfd054611f4c2ad0b171",
+      "dataset_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+      "status": "invalid_no_optimizer_updates",
+      "optimizer_updates_inferred": 0,
+      "iterations": 18,
+      "accumulation_steps": 32,
+      "method": "Recorded args and result rows; max(ni-last_opt_step)=iterations < accumulation_steps with warmup disabled. Retained-head parameters also directly equal baseline."
+    }
+  },
+  {
+    "run": "training_retained_head",
+    "epochs_completed": 6,
+    "nbs": 64,
+    "warmup_epochs": 0.0,
+    "head_classes": 80,
+    "completed_metadata": {
+      "best": "/workspace/computer-vision-project/local/manual-pilot/training_retained_head/fit/weights/best.pt",
+      "sha256": "8c001880223eb32c49ef76df640fc8372eb9494b91aeb797a49157ae1940af75",
+      "dataset_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+      "status": "invalid_no_optimizer_updates",
+      "optimizer_updates_inferred": 0,
+      "iterations": 18,
+      "accumulation_steps": 32,
+      "method": "Recorded args and result rows; max(ni-last_opt_step)=iterations < accumulation_steps with warmup disabled. Retained-head parameters also directly equal baseline."
+    }
+  },
+  {
+    "run": "training_retained_verified",
+    "epochs_completed": 6,
+    "nbs": 2,
+    "warmup_epochs": 0.0,
+    "head_classes": 80,
+    "completed_metadata": {
+      "best": "/workspace/computer-vision-project/local/manual-pilot/training_retained_verified/fit/weights/best.pt",
+      "sha256": "1e708b83e5c70385e1c410b4fb6f4f9df9d3fed72995c9f565bfd68227f2061d",
+      "dataset_sha256": "848c8db01ac944ddb05a14ad2a5a7aa944253cc152cbeaa890bd399b543b9a82",
+      "optimizer_updates": 18,
+      "changed_matching_parameter_tensors": 154,
+      "status": "verified"
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "status": "completed",
+  "model_id": "yolo11s_verified_finetune",
+  "model_spec": {
+    "id": "yolo11s_verified_finetune",
+    "weights": "../../local/manual-pilot/training_retained_verified/fit/weights/best.pt",
+    "target_name": "player",
+    "pitch_filter": false
+  },
+  "weights_sha256": "1e708b83e5c70385e1c410b4fb6f4f9df9d3fed72995c9f565bfd68227f2061d",
+  "data_fingerprint": "948d3bcc0f0674b5b528411032debebdaa7e4d3e15e876a1632cb3f7cb468dbf",
+  "split": "test",
+  "clips": [
+    "gladbach_test"
+  ],
+  "common": {
+    "conf": 0.1,
+    "nms_iou": 0.7,
+    "imgsz": 640,
+    "device": "cpu",
+    "max_det": 300,
+    "threads": 2,
+    "tracker": "bytetrack",
+    "tracker_frame_rate": 30
+  },
+  "tracker_config": {
+    "tracker_type": "bytetrack",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true
+  },
+  "warnings": [
+    "stuttgart_train / stuttgart_val: same source, temporal pilot only",
+    "cologne_train / cologne_val: same source, temporal pilot only"
+  ],
+  "implementation_sha256": "d56ed79f9f8339c849b2e77769fa03c0c059d5a1deb6e2675862735fb034358a",
+  "versions": {
+    "torch": "2.5.1+cpu",
+    "torchvision": "0.20.1+cpu",
+    "ultralytics": "8.3.221",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "python": "3.12.14",
+  "frame_count": 10,
+  "model_parameters": 9443760,
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "cuda": false
+  },
+  "detector_tracker_seconds": 1.6110495740140323,
+  "end_to_end_seconds": 2.2698083170034806,
+  "artifacts": {
+    "detections.csv": "2ba06aa6c175710a25a842d05bf29d7d2699825fdaffc27204e676e9151670ff",
+    "tracks.csv": "1aec2c7d09d6412b1db8a5281012db852dd217d60bddf68f245e3c781ff043a2",
+    "raw_detections.csv": "2ba06aa6c175710a25a842d05bf29d7d2699825fdaffc27204e676e9151670ff",
+    "timing.csv": "355591527e70eee4527bcaa8fdc895b257d409bca966a358a72c6309dae69d4b"
+  },
+  "comparison_key": "8a574683272f8fd5f35e68af071878a92f38bc1a0ce15e74f5ea80f48b2877e3"
+}

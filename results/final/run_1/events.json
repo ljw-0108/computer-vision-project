@@ -1,0 +1,5197 @@
+[
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 3,
+    "pred_id": null,
+    "bbox": [
+      424.79132080078125,
+      480.9751281738281,
+      440.41314697265625,
+      524.5230712890625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1013.3463134765625,
+      435.03570556640625,
+      1034.859375,
+      472.5567626953125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1344.2861328125,
+      630.5654296875,
+      1363.1002197265625,
+      683.753662109375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      955.5701293945312,
+      491.3648986816406,
+      974.1923217773438,
+      532.3233642578125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1186.491943359375,
+      441.01611328125,
+      1200.379150390625,
+      473.514404296875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1262.44921875,
+      542.4556884765625,
+      1291.1846923828125,
+      590.4611206054688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      923.2401123046875,
+      445.6187438964844,
+      938.959716796875,
+      479.0096740722656
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      866.095458984375,
+      639.55712890625,
+      890.4684448242188,
+      690.5498046875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1345.9141845703125,
+      496.749755859375,
+      1362.4727783203125,
+      541.8153076171875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1202.0328369140625,
+      528.9796142578125,
+      1219.4417724609375,
+      572.492431640625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      865,
+      397,
+      897,
+      445
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1202.232177734375,
+      416.17987060546875,
+      1217.38916015625,
+      454.357177734375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1216.042236328125,
+      473.0858459472656,
+      1239.473876953125,
+      515.9088745117188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1287.9844970703125,
+      434.08135986328125,
+      1306.416259765625,
+      471.02215576171875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 0,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      723.4942016601562,
+      716.262939453125,
+      752.2232666015625,
+      788.1344604492188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 0,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1629.976318359375,
+      675.4391479492188,
+      1656.65771484375,
+      740.3851928710938
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 0,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1211.1190185546875,
+      709.3040771484375,
+      1236.821533203125,
+      771.8338623046875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 0,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      861.8659057617188,
+      397.7458190917969,
+      879.8215942382812,
+      457.7591857910156
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 3,
+    "pred_id": null,
+    "bbox": [
+      425.74090576171875,
+      479.190673828125,
+      442.0436096191406,
+      524.2644653320312
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.8472290039062,
+      435.47698974609375,
+      1035.22021484375,
+      472.2271728515625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1342.9765625,
+      629.2973022460938,
+      1362.4014892578125,
+      683.86962890625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      956.6171264648438,
+      490.2179260253906,
+      972.3572387695312,
+      530.60986328125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1258.0404052734375,
+      542.0105590820312,
+      1290.4178466796875,
+      588.4642333984375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1201.6417236328125,
+      528.4326782226562,
+      1218.083740234375,
+      573.1649780273438
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      925.913818359375,
+      444.4100036621094,
+      941.0196533203125,
+      480.6654357910156
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      866,
+      397,
+      897,
+      444
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1345.2247314453125,
+      496.9177551269531,
+      1361.487060546875,
+      542.2042236328125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1202.3497314453125,
+      415.89471435546875,
+      1217.20654296875,
+      452.87725830078125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1185.370849609375,
+      440.92181396484375,
+      1197.9803466796875,
+      473.26336669921875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1287.9595947265625,
+      434.1693420410156,
+      1303.659423828125,
+      470.8030700683594
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1216.023193359375,
+      471.0,
+      1241.266845703125,
+      516.1783447265625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      864.4293823242188,
+      641.0491333007812,
+      885.7318725585938,
+      688.8076171875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 1,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      725.0944213867188,
+      715.4267578125,
+      754.1770629882812,
+      788.2005615234375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 1,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1627.0528564453125,
+      693.8933715820312,
+      1651.7977294921875,
+      740.2646484375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 1,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1213.125732421875,
+      709.0224609375,
+      1236.3497314453125,
+      771.9473876953125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.4010620117188,
+      436.5226135253906,
+      1035.13427734375,
+      471.9595642089844
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      957.9544067382812,
+      489.0299377441406,
+      972.0189208984375,
+      531.1812744140625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1201.447509765625,
+      528.534912109375,
+      1217.6827392578125,
+      573.0337524414062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1340.9688720703125,
+      628.90576171875,
+      1361.4134521484375,
+      683.7160034179688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      929.7819213867188,
+      444.0698547363281,
+      944.2659301757812,
+      481.8948669433594
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1254.8895263671875,
+      541.5362548828125,
+      1287.14794921875,
+      587.9512329101562
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1344.8529052734375,
+      497.33843994140625,
+      1360.5146484375,
+      542.9360961914062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1287.069580078125,
+      434.1704406738281,
+      1302.3162841796875,
+      470.2845153808594
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      867,
+      396,
+      898,
+      443
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1202.1474609375,
+      415.8533020019531,
+      1217.5869140625,
+      452.3207702636719
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      863.6898193359375,
+      641.7978515625,
+      884.058837890625,
+      688.7125854492188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1216.31298828125,
+      467.2746276855469,
+      1242.059814453125,
+      515.144775390625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1184.0465087890625,
+      440.68798828125,
+      1197.3980712890625,
+      471.009521484375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 2,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      726.14208984375,
+      713.580810546875,
+      755.36376953125,
+      788.3084106445312
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 2,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1625.396484375,
+      683.4146728515625,
+      1651.730712890625,
+      738.4349365234375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 2,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      863.800048828125,
+      397.53717041015625,
+      882.380859375,
+      454.527099609375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 2,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1215.71044921875,
+      708.3919067382812,
+      1236.5394287109375,
+      769.1840209960938
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 2,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      605.9569702148438,
+      339.3416748046875,
+      619.177734375,
+      367.0078125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      958.4893798828125,
+      488.7518310546875,
+      971.00830078125,
+      530.6841430664062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1286.3892822265625,
+      433.9546813964844,
+      1301.6031494140625,
+      469.5080871582031
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1200.6580810546875,
+      526.8956298828125,
+      1217.553955078125,
+      572.3804931640625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1343.1558837890625,
+      496.31268310546875,
+      1360.2218017578125,
+      542.203125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      932.2413940429688,
+      441.6856384277344,
+      947.1542358398438,
+      480.4346008300781
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      861.5509643554688,
+      641.5670166015625,
+      880.2921752929688,
+      688.8908081054688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1254.1429443359375,
+      543.4440307617188,
+      1280.4566650390625,
+      588.3312377929688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1201.0048828125,
+      415.58331298828125,
+      1217.4119873046875,
+      451.47564697265625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.421875,
+      436.7991943359375,
+      1031.009765625,
+      471.0676574707031
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      866,
+      395,
+      896,
+      440
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1183.0804443359375,
+      440.0658874511719,
+      1196.35009765625,
+      471.12872314453125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1214,
+      462,
+      1242,
+      516
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 3,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      726.8221435546875,
+      713.8495483398438,
+      757.10986328125,
+      784.3768310546875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 3,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1630.770751953125,
+      674.01123046875,
+      1666.35400390625,
+      737.6597900390625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 3,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      864.6974487304688,
+      400.04461669921875,
+      882.3923950195312,
+      450.005859375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 3,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1623.1201171875,
+      675.8029174804688,
+      1661.334228515625,
+      738.4780883789062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 3,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1215.943359375,
+      708.35009765625,
+      1236.7064208984375,
+      770.630126953125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      958.3716430664062,
+      489.7277526855469,
+      970.05615234375,
+      529.4209594726562
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1200.007080078125,
+      522.710205078125,
+      1217.32373046875,
+      571.3236083984375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1342.11474609375,
+      495.8813781738281,
+      1359.9935302734375,
+      541.4498901367188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1284.989501953125,
+      432.9300842285156,
+      1302.10986328125,
+      469.7959899902344
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      858.983642578125,
+      640.9005126953125,
+      880.4088134765625,
+      689.0096435546875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.4476928710938,
+      436.0099182128906,
+      1023.5568237304688,
+      470.66107177734375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1180.664794921875,
+      439.16485595703125,
+      1197.8192138671875,
+      473.55316162109375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      935.958984375,
+      440.21612548828125,
+      949.6966552734375,
+      477.14208984375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1253.5579833984375,
+      544.1299438476562,
+      1274.9315185546875,
+      588.853271484375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1197.4989013671875,
+      410.63323974609375,
+      1216.0247802734375,
+      452.9272155761719
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1214,
+      461,
+      1240,
+      514
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      865,
+      393,
+      883,
+      424
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      729.3617553710938,
+      712.8430786132812,
+      758.6050415039062,
+      785.6575927734375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1626.8602294921875,
+      676.7499389648438,
+      1662.8873291015625,
+      738.844482421875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      865.171875,
+      392.5430603027344,
+      883.9932861328125,
+      453.7369079589844
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1216.4630126953125,
+      707.572509765625,
+      1237.68896484375,
+      770.2789916992188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      607.6880493164062,
+      336.1992492675781,
+      620.7476196289062,
+      366.93304443359375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      997.5062255859375,
+      765.8385009765625,
+      1027.9449462890625,
+      828.2128295898438
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      957.7718505859375,
+      488.83905029296875,
+      970.8036499023438,
+      529.7010498046875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1199.653564453125,
+      522.0096435546875,
+      1216.75048828125,
+      569.8056640625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1339.5596923828125,
+      495.97210693359375,
+      1360.3212890625,
+      542.0824584960938
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1284.048095703125,
+      433.2813720703125,
+      1302.1605224609375,
+      468.506103515625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      938.4395751953125,
+      437.7813720703125,
+      951.8456420898438,
+      474.28582763671875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      855.9904174804688,
+      641.16748046875,
+      880.4979858398438,
+      689.9954223632812
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1180.16357421875,
+      438.73529052734375,
+      1198.6953125,
+      471.84698486328125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1253.1827392578125,
+      544.3314208984375,
+      1268.3555908203125,
+      588.0419921875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1195.184326171875,
+      403.56243896484375,
+      1215.2493896484375,
+      451.30810546875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.3605346679688,
+      436.3378601074219,
+      1023.7446899414062,
+      469.7619323730469
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1213,
+      461,
+      1240,
+      513
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      862.6510620117188,
+      390.6069030761719,
+      877.5232543945312,
+      422.0841979980469
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      729.5446166992188,
+      711.2623291015625,
+      760.0809326171875,
+      785.5160522460938
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1634.3829345703125,
+      676.920654296875,
+      1662.4771728515625,
+      738.7262573242188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      998.0874633789062,
+      765.39990234375,
+      1027.328125,
+      831.2766723632812
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1616.7879638671875,
+      678.65185546875,
+      1653.6690673828125,
+      740.2813110351562
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      865.7062377929688,
+      393.4425048828125,
+      886.7313232421875,
+      450.71112060546875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1218.29345703125,
+      707.1476440429688,
+      1237.329833984375,
+      768.394775390625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 2,
+    "pred_id": null,
+    "bbox": [
+      1696.6505126953125,
+      445.5714111328125,
+      1714.63623046875,
+      483.845947265625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 5,
+    "pred_id": null,
+    "bbox": [
+      781.6140747070312,
+      532.02685546875,
+      800.4622192382812,
+      581.211181640625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      957.3837890625,
+      488.35308837890625,
+      971.375244140625,
+      529.2418212890625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1324.9637451171875,
+      629.9150390625,
+      1357.461181640625,
+      685.3916625976562
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1336.6971435546875,
+      495.58612060546875,
+      1360.9970703125,
+      542.0657958984375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1198.2972412109375,
+      521.0022583007812,
+      1216.505615234375,
+      566.0724487304688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.6260986328125,
+      432.705078125,
+      1302.473876953125,
+      467.9399719238281
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      855.3209838867188,
+      641.0360107421875,
+      881.6936645507812,
+      691.5748901367188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1178.5379638671875,
+      438.1651916503906,
+      1198.278564453125,
+      470.626953125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1252.0711669921875,
+      544.7633666992188,
+      1270.3450927734375,
+      588.349609375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      941.3323974609375,
+      436.4190673828125,
+      955.20556640625,
+      471.5390625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1195.4927978515625,
+      400.5556640625,
+      1214.5577392578125,
+      450.77655029296875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1010.1527709960938,
+      436.6326599121094,
+      1023.4165649414062,
+      469.2426452636719
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1212,
+      461,
+      1239,
+      512
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      861.1138916015625,
+      389.989501953125,
+      877.878662109375,
+      423.1136474609375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      730.6141967773438,
+      710.5761108398438,
+      759.44580078125,
+      781.4937744140625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1635.4849853515625,
+      675.7973022460938,
+      1660.4847412109375,
+      739.613037109375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1622.637451171875,
+      678.2393188476562,
+      1658.14453125,
+      741.091552734375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      608.7855224609375,
+      340.8133850097656,
+      622.1714477539062,
+      367.4017639160156
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      999.1671752929688,
+      765.8490600585938,
+      1027.81103515625,
+      829.1456909179688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1217.993896484375,
+      706.7201538085938,
+      1236.8922119140625,
+      767.5031127929688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1617.181396484375,
+      681.2479248046875,
+      1648.52978515625,
+      741.8411865234375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 5,
+    "pred_id": null,
+    "bbox": [
+      780.9481201171875,
+      532.0076904296875,
+      802.08251953125,
+      579.1990356445312
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1335.455322265625,
+      495.6986389160156,
+      1361.60205078125,
+      541.2982788085938
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1197.535400390625,
+      520.42919921875,
+      1215.9298095703125,
+      564.936279296875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1324.20849609375,
+      631.0679321289062,
+      1355.2608642578125,
+      687.4058227539062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      956.4448852539062,
+      488.03338623046875,
+      972.4354858398438,
+      528.5772094726562
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.718505859375,
+      432.9678039550781,
+      1301.9873046875,
+      467.8136901855469
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 12,
+    "pred_id": null,
+    "bbox": [
+      1641.933837890625,
+      677.1605224609375,
+      1659.23876953125,
+      726.1831665039062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      852.7637329101562,
+      640.9651489257812,
+      880.5558471679688,
+      693.968505859375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1176.6705322265625,
+      438.7982482910156,
+      1198.34619140625,
+      469.4777526855469
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1250.63134765625,
+      542.4102783203125,
+      1268.19775390625,
+      587.2335815429688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1211,
+      460,
+      1239,
+      512
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1008.5484619140625,
+      435.4477844238281,
+      1023.7943725585938,
+      469.1027526855469
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      943.4615478515625,
+      436.8190612792969,
+      956.9974365234375,
+      469.2962951660156
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1194.39208984375,
+      395.11907958984375,
+      1213.7935791015625,
+      450.55572509765625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      859.3094482421875,
+      389.6641845703125,
+      877.5773315429688,
+      422.8677062988281
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 7,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1626.0008544921875,
+      676.904541015625,
+      1660.8458251953125,
+      738.1893920898438
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 7,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      732.8137817382812,
+      710.1758422851562,
+      761.2149047851562,
+      782.7696533203125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 7,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1001.5538330078125,
+      765.5729370117188,
+      1029.7418212890625,
+      830.1128540039062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 7,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      608.422119140625,
+      336.8184814453125,
+      622.4159545898438,
+      367.0638427734375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 7,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1705.3681640625,
+      335.35125732421875,
+      1723.871337890625,
+      375.5950012207031
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 5,
+    "pred_id": null,
+    "bbox": [
+      781.6403198242188,
+      530.9793090820312,
+      803.259765625,
+      578.1800537109375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1335.264404296875,
+      496.2769775390625,
+      1361.562744140625,
+      541.616455078125
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      955.4163818359375,
+      487.70416259765625,
+      973.3504638671875,
+      528.2514038085938
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1196.9451904296875,
+      518.2846069335938,
+      1215.5831298828125,
+      562.8041381835938
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1326.34130859375,
+      632.3806762695312,
+      1351.21875,
+      686.3084106445312
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1007.7196655273438,
+      434.47320556640625,
+      1024.215576171875,
+      468.5657958984375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.5166015625,
+      432.6294250488281,
+      1300.5301513671875,
+      467.4771423339844
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 12,
+    "pred_id": null,
+    "bbox": [
+      1640.099853515625,
+      676.321533203125,
+      1660.08251953125,
+      726.5296020507812
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1248.957275390625,
+      541.2978515625,
+      1267.1949462890625,
+      587.52880859375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1176.2978515625,
+      438.7091979980469,
+      1196.831298828125,
+      468.9232482910156
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      851.9996337890625,
+      641.8656616210938,
+      878.2950439453125,
+      694.3421630859375
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      946.5628051757812,
+      436.6230773925781,
+      960.3702392578125,
+      468.9552917480469
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1211,
+      460,
+      1239,
+      511
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      857.9183349609375,
+      388.6776123046875,
+      877.0616455078125,
+      420.80712890625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1196.521728515625,
+      396.0750732421875,
+      1213.657470703125,
+      448.8776550292969
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 8,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1626.2940673828125,
+      675.6130981445312,
+      1660.9815673828125,
+      737.7577514648438
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 8,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      733.7117309570312,
+      711.1404418945312,
+      762.6708984375,
+      780.6470947265625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 8,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1616.912841796875,
+      678.6787719726562,
+      1656.828369140625,
+      739.500244140625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 8,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1001.7861938476562,
+      764.0640258789062,
+      1028.5869140625,
+      828.6295776367188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1334.847412109375,
+      497.4870300292969,
+      1359.9976806640625,
+      541.6806030273438
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1327.0086669921875,
+      631.901611328125,
+      1347.6497802734375,
+      686.7316284179688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1196.939697265625,
+      518.7063598632812,
+      1213.710693359375,
+      562.2554321289062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1246.731201171875,
+      541.47705078125,
+      1267.1156005859375,
+      586.9762573242188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.1640625,
+      432.48486328125,
+      1298.8349609375,
+      467.4694519042969
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      954.6559448242188,
+      488.21368408203125,
+      974.0383911132812,
+      527.5733032226562
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1210,
+      460,
+      1239,
+      511
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1006.777587890625,
+      433.4208068847656,
+      1024.072021484375,
+      469.5954895019531
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1176.6361083984375,
+      438.7169494628906,
+      1193.1060791015625,
+      470.60943603515625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      949.0545654296875,
+      434.92730712890625,
+      962.5003662109375,
+      469.8837890625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1199.0341796875,
+      410.48016357421875,
+      1214.0987548828125,
+      448.9705810546875
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      856,
+      388,
+      876,
+      423
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 9,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1622.5504150390625,
+      675.0015258789062,
+      1660.642578125,
+      737.6372680664062
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 9,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      736.1475830078125,
+      714.7640380859375,
+      762.1580810546875,
+      782.1754760742188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 9,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1616.2078857421875,
+      678.091796875,
+      1650.4654541015625,
+      738.5680541992188
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 9,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1002.0628051757812,
+      764.9840698242188,
+      1029.812744140625,
+      829.7052612304688
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 9,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      1218.46044921875,
+      706.637939453125,
+      1236.7523193359375,
+      768.480712890625
+    ]
+  },
+  {
+    "mode": "detection",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 9,
+    "gt_id": null,
+    "pred_id": null,
+    "bbox": [
+      609.4483032226562,
+      331.5558776855469,
+      623.2191162109375,
+      365.3677673339844
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 3,
+    "pred_id": null,
+    "bbox": [
+      424.79132080078125,
+      480.9751281738281,
+      440.41314697265625,
+      524.5230712890625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1013.3463134765625,
+      435.03570556640625,
+      1034.859375,
+      472.5567626953125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1344.2861328125,
+      630.5654296875,
+      1363.1002197265625,
+      683.753662109375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      955.5701293945312,
+      491.3648986816406,
+      974.1923217773438,
+      532.3233642578125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1186.491943359375,
+      441.01611328125,
+      1200.379150390625,
+      473.514404296875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1262.44921875,
+      542.4556884765625,
+      1291.1846923828125,
+      590.4611206054688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      923.2401123046875,
+      445.6187438964844,
+      938.959716796875,
+      479.0096740722656
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      866.095458984375,
+      639.55712890625,
+      890.4684448242188,
+      690.5498046875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1345.9141845703125,
+      496.749755859375,
+      1362.4727783203125,
+      541.8153076171875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1202.0328369140625,
+      528.9796142578125,
+      1219.4417724609375,
+      572.492431640625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      865,
+      397,
+      897,
+      445
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1202.232177734375,
+      416.17987060546875,
+      1217.38916015625,
+      454.357177734375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1216.042236328125,
+      473.0858459472656,
+      1239.473876953125,
+      515.9088745117188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 0,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1287.9844970703125,
+      434.08135986328125,
+      1306.416259765625,
+      471.02215576171875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 0,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      723.4942626953125,
+      716.262939453125,
+      752.2233276367188,
+      788.1344604492188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 0,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1629.976318359375,
+      675.4391479492188,
+      1656.65771484375,
+      740.3851928710938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 3,
+    "pred_id": null,
+    "bbox": [
+      425.74090576171875,
+      479.190673828125,
+      442.0436096191406,
+      524.2644653320312
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.8472290039062,
+      435.47698974609375,
+      1035.22021484375,
+      472.2271728515625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1342.9765625,
+      629.2973022460938,
+      1362.4014892578125,
+      683.86962890625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      956.6171264648438,
+      490.2179260253906,
+      972.3572387695312,
+      530.60986328125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1258.0404052734375,
+      542.0105590820312,
+      1290.4178466796875,
+      588.4642333984375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1201.6417236328125,
+      528.4326782226562,
+      1218.083740234375,
+      573.1649780273438
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      925.913818359375,
+      444.4100036621094,
+      941.0196533203125,
+      480.6654357910156
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      866,
+      397,
+      897,
+      444
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1345.2247314453125,
+      496.9177551269531,
+      1361.487060546875,
+      542.2042236328125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1202.3497314453125,
+      415.89471435546875,
+      1217.20654296875,
+      452.87725830078125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1185.370849609375,
+      440.92181396484375,
+      1197.9803466796875,
+      473.26336669921875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1287.9595947265625,
+      434.1693420410156,
+      1303.659423828125,
+      470.8030700683594
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1216.023193359375,
+      471.0,
+      1241.266845703125,
+      516.1783447265625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 1,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      864.4293823242188,
+      641.0491333007812,
+      885.7318725585938,
+      688.8076171875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 1,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      724.8798217773438,
+      715.537353515625,
+      753.9216918945312,
+      788.1918334960938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 1,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1629.851318359375,
+      691.453125,
+      1650.0284423828125,
+      740.2805786132812
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      742.986328125,
+      552.4248657226562,
+      762.1792602539062,
+      599.8380126953125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 3,
+    "pred_id": null,
+    "bbox": [
+      427.9340515136719,
+      476.3997802734375,
+      444.1529846191406,
+      521.642578125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.4010620117188,
+      436.5226135253906,
+      1035.13427734375,
+      471.9595642089844
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      957.9544067382812,
+      489.0299377441406,
+      972.0189208984375,
+      531.1812744140625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1201.447509765625,
+      528.534912109375,
+      1217.6827392578125,
+      573.0337524414062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1340.9688720703125,
+      628.90576171875,
+      1361.4134521484375,
+      683.7160034179688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 4,
+    "pred_id": null,
+    "bbox": [
+      275.2720947265625,
+      520.3115844726562,
+      299.264404296875,
+      563.0130615234375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      929.7819213867188,
+      444.0698547363281,
+      944.2659301757812,
+      481.8948669433594
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1254.8895263671875,
+      541.5362548828125,
+      1287.14794921875,
+      587.9512329101562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1344.8529052734375,
+      497.33843994140625,
+      1360.5146484375,
+      542.9360961914062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1287.069580078125,
+      434.1704406738281,
+      1302.3162841796875,
+      470.2845153808594
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      867,
+      396,
+      898,
+      443
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1202.1474609375,
+      415.8533020019531,
+      1217.5869140625,
+      452.3207702636719
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      863.6898193359375,
+      641.7978515625,
+      884.058837890625,
+      688.7125854492188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1216.31298828125,
+      467.2746276855469,
+      1242.059814453125,
+      515.144775390625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 2,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1184.0465087890625,
+      440.68798828125,
+      1197.3980712890625,
+      471.009521484375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 2,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      725.6907348632812,
+      713.9803466796875,
+      755.3738403320312,
+      788.2853393554688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 2,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1627.4993896484375,
+      685.0026245117188,
+      1649.7811279296875,
+      738.6788940429688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      744.9446411132812,
+      552.5791625976562,
+      762.93603515625,
+      598.9903564453125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      958.4893798828125,
+      488.7518310546875,
+      971.00830078125,
+      530.6841430664062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1338.814208984375,
+      629.430908203125,
+      1360.14453125,
+      684.1365966796875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 4,
+    "pred_id": null,
+    "bbox": [
+      276.507568359375,
+      520.38134765625,
+      299.1240234375,
+      564.5996704101562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 7,
+    "pred_id": null,
+    "bbox": [
+      1558.2320556640625,
+      618.810302734375,
+      1576.01416015625,
+      667.2724609375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1286.3892822265625,
+      433.9546813964844,
+      1301.6031494140625,
+      469.5080871582031
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1200.6580810546875,
+      526.8956298828125,
+      1217.553955078125,
+      572.3804931640625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1343.1558837890625,
+      496.31268310546875,
+      1360.2218017578125,
+      542.203125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      932.2413940429688,
+      441.6856384277344,
+      947.1542358398438,
+      480.4346008300781
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      861.5509643554688,
+      641.5670166015625,
+      880.2921752929688,
+      688.8908081054688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1254.1429443359375,
+      543.4440307617188,
+      1280.4566650390625,
+      588.3312377929688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1201.0048828125,
+      415.58331298828125,
+      1217.4119873046875,
+      451.47564697265625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.421875,
+      436.7991943359375,
+      1031.009765625,
+      471.0676574707031
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      866,
+      395,
+      896,
+      440
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1183.0804443359375,
+      440.0658874511719,
+      1196.35009765625,
+      471.12872314453125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 3,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1214,
+      462,
+      1242,
+      516
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 3,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      727.4276123046875,
+      713.6986083984375,
+      756.1324462890625,
+      785.3541259765625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "referee",
+    "frame": 3,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1628.318115234375,
+      677.7827758789062,
+      1653.8961181640625,
+      738.3406982421875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      958.3716430664062,
+      489.7277526855469,
+      970.05615234375,
+      529.4209594726562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      745.5844116210938,
+      552.5247802734375,
+      765.8953857421875,
+      599.33251953125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1200.007080078125,
+      522.710205078125,
+      1217.32373046875,
+      571.3236083984375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1334.37890625,
+      629.3179321289062,
+      1359.2677001953125,
+      684.4822998046875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 4,
+    "pred_id": null,
+    "bbox": [
+      278.9122314453125,
+      519.978515625,
+      301.442626953125,
+      565.0376586914062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1342.11474609375,
+      495.8813781738281,
+      1359.9935302734375,
+      541.4498901367188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1284.989501953125,
+      432.9300842285156,
+      1302.10986328125,
+      469.7959899902344
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 7,
+    "pred_id": null,
+    "bbox": [
+      1554.2545166015625,
+      618.8963012695312,
+      1575.7349853515625,
+      667.2680053710938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      858.983642578125,
+      640.9005126953125,
+      880.4088134765625,
+      689.0096435546875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.4476928710938,
+      436.0099182128906,
+      1023.5568237304688,
+      470.66107177734375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1180.664794921875,
+      439.16485595703125,
+      1197.8192138671875,
+      473.55316162109375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      935.958984375,
+      440.21612548828125,
+      949.6966552734375,
+      477.14208984375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1253.5579833984375,
+      544.1299438476562,
+      1274.9315185546875,
+      588.853271484375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1197.4989013671875,
+      410.63323974609375,
+      1216.0247802734375,
+      452.9272155761719
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1214,
+      461,
+      1240,
+      514
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 4,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      865,
+      393,
+      883,
+      424
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      729.1392211914062,
+      712.9114990234375,
+      758.1555786132812,
+      785.3363647460938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 4,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1630.4293212890625,
+      676.0084838867188,
+      1657.2757568359375,
+      738.5143432617188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      957.7718505859375,
+      488.83905029296875,
+      970.8036499023438,
+      529.7010498046875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      748.3639526367188,
+      553.8245239257812,
+      766.3806762695312,
+      598.5011596679688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1199.653564453125,
+      522.0096435546875,
+      1216.75048828125,
+      569.8056640625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1327.8475341796875,
+      629.3240356445312,
+      1358.6649169921875,
+      684.3541870117188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1339.5596923828125,
+      495.97210693359375,
+      1360.3212890625,
+      542.0824584960938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1284.048095703125,
+      433.2813720703125,
+      1302.1605224609375,
+      468.506103515625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 7,
+    "pred_id": null,
+    "bbox": [
+      1551.7200927734375,
+      618.093994140625,
+      1575.9185791015625,
+      666.6886596679688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      938.4395751953125,
+      437.7813720703125,
+      951.8456420898438,
+      474.28582763671875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      855.9904174804688,
+      641.16748046875,
+      880.4979858398438,
+      689.9954223632812
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1180.16357421875,
+      438.73529052734375,
+      1198.6953125,
+      471.84698486328125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1253.1827392578125,
+      544.3314208984375,
+      1268.3555908203125,
+      588.0419921875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1195.184326171875,
+      403.56243896484375,
+      1215.2493896484375,
+      451.30810546875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1011.3605346679688,
+      436.3378601074219,
+      1023.7446899414062,
+      469.7619323730469
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1213,
+      461,
+      1240,
+      513
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 5,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      862.6510620117188,
+      390.6069030761719,
+      877.5232543945312,
+      422.0841979980469
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      730.0218505859375,
+      711.5499267578125,
+      759.5956420898438,
+      785.2642822265625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 5,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1633.810302734375,
+      675.7163696289062,
+      1660.8775634765625,
+      738.544921875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 2,
+    "pred_id": null,
+    "bbox": [
+      1696.6505126953125,
+      445.5714111328125,
+      1714.63623046875,
+      483.845947265625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 5,
+    "pred_id": null,
+    "bbox": [
+      781.6140747070312,
+      532.02685546875,
+      800.4622192382812,
+      581.211181640625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      957.3837890625,
+      488.35308837890625,
+      971.375244140625,
+      529.2418212890625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      749.5499877929688,
+      553.3544921875,
+      766.9381713867188,
+      597.92431640625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1324.9637451171875,
+      629.9150390625,
+      1357.461181640625,
+      685.3916625976562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1336.6971435546875,
+      495.58612060546875,
+      1360.9970703125,
+      542.0657958984375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1198.2972412109375,
+      521.0022583007812,
+      1216.505615234375,
+      566.0724487304688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.6260986328125,
+      432.705078125,
+      1302.473876953125,
+      467.9399719238281
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 7,
+    "pred_id": null,
+    "bbox": [
+      1544.7520751953125,
+      616.8038940429688,
+      1574.0833740234375,
+      666.1437377929688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      855.3209838867188,
+      641.0360107421875,
+      881.6936645507812,
+      691.5748901367188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1178.5379638671875,
+      438.1651916503906,
+      1198.278564453125,
+      470.626953125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1252.0711669921875,
+      544.7633666992188,
+      1270.3450927734375,
+      588.349609375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      941.3323974609375,
+      436.4190673828125,
+      955.20556640625,
+      471.5390625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1195.4927978515625,
+      400.5556640625,
+      1214.5577392578125,
+      450.77655029296875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1010.1527709960938,
+      436.6326599121094,
+      1023.4165649414062,
+      469.2426452636719
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1212,
+      461,
+      1239,
+      512
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 6,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      861.1138916015625,
+      389.989501953125,
+      877.878662109375,
+      423.1136474609375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      730.8910522460938,
+      710.6271362304688,
+      759.73876953125,
+      782.4754028320312
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 6,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1634.525390625,
+      675.009765625,
+      1662.0263671875,
+      739.1860961914062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 2,
+    "pred_id": null,
+    "bbox": [
+      1695.2041015625,
+      445.84844970703125,
+      1715.1805419921875,
+      484.1363525390625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 5,
+    "pred_id": null,
+    "bbox": [
+      780.9481201171875,
+      532.0076904296875,
+      802.08251953125,
+      579.1990356445312
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1335.455322265625,
+      495.6986389160156,
+      1361.60205078125,
+      541.2982788085938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      750.3693237304688,
+      551.7777099609375,
+      767.6488037109375,
+      597.554443359375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1197.535400390625,
+      520.42919921875,
+      1215.9298095703125,
+      564.936279296875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1324.20849609375,
+      631.0679321289062,
+      1355.2608642578125,
+      687.4058227539062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      956.4448852539062,
+      488.03338623046875,
+      972.4354858398438,
+      528.5772094726562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.718505859375,
+      432.9678039550781,
+      1301.9873046875,
+      467.8136901855469
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 12,
+    "pred_id": null,
+    "bbox": [
+      1641.933837890625,
+      677.1605224609375,
+      1659.23876953125,
+      726.1831665039062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      852.7637329101562,
+      640.9651489257812,
+      880.5558471679688,
+      693.968505859375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 7,
+    "pred_id": null,
+    "bbox": [
+      1539.26806640625,
+      617.8511352539062,
+      1571.1064453125,
+      664.4768676757812
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1176.6705322265625,
+      438.7982482910156,
+      1198.34619140625,
+      469.4777526855469
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1250.63134765625,
+      542.4102783203125,
+      1268.19775390625,
+      587.2335815429688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1211,
+      460,
+      1239,
+      512
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1008.5484619140625,
+      435.4477844238281,
+      1023.7943725585938,
+      469.1027526855469
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      943.4615478515625,
+      436.8190612792969,
+      956.9974365234375,
+      469.2962951660156
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1194.39208984375,
+      395.11907958984375,
+      1213.7935791015625,
+      450.55572509765625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 7,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      859.3094482421875,
+      389.6641845703125,
+      877.5773315429688,
+      422.8677062988281
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 7,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      732.315673828125,
+      710.0607299804688,
+      761.3043823242188,
+      782.3789672851562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "unmatched",
+    "frame": 7,
+    "gt_id": null,
+    "pred_id": 8,
+    "bbox": [
+      1631.735107421875,
+      675.5896606445312,
+      1659.2493896484375,
+      738.4769287109375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "IDSW",
+    "frame": 8,
+    "gt_id": 12,
+    "pred_id": 8,
+    "previous_pred_id": 1,
+    "previous_frame": 6,
+    "bbox": [
+      1640.099853515625,
+      676.321533203125,
+      1660.08251953125,
+      726.5296020507812
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 5,
+    "pred_id": null,
+    "bbox": [
+      781.6403198242188,
+      530.9793090820312,
+      803.259765625,
+      578.1800537109375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 2,
+    "pred_id": null,
+    "bbox": [
+      1693.265625,
+      445.6383361816406,
+      1715.745849609375,
+      484.1186828613281
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 3,
+    "pred_id": null,
+    "bbox": [
+      435.2603759765625,
+      474.25067138671875,
+      453.8714904785156,
+      516.8252563476562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      751.5503540039062,
+      551.5914916992188,
+      769.6334838867188,
+      598.1004638671875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1335.264404296875,
+      496.2769775390625,
+      1361.562744140625,
+      541.616455078125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 7,
+    "pred_id": null,
+    "bbox": [
+      1534.245849609375,
+      617.8321533203125,
+      1567.52490234375,
+      666.1826171875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      955.4163818359375,
+      487.70416259765625,
+      973.3504638671875,
+      528.2514038085938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1196.9451904296875,
+      518.2846069335938,
+      1215.5831298828125,
+      562.8041381835938
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1326.34130859375,
+      632.3806762695312,
+      1351.21875,
+      686.3084106445312
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1007.7196655273438,
+      434.47320556640625,
+      1024.215576171875,
+      468.5657958984375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.5166015625,
+      432.6294250488281,
+      1300.5301513671875,
+      467.4771423339844
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1248.957275390625,
+      541.2978515625,
+      1267.1949462890625,
+      587.52880859375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1176.2978515625,
+      438.7091979980469,
+      1196.831298828125,
+      468.9232482910156
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      851.9996337890625,
+      641.8656616210938,
+      878.2950439453125,
+      694.3421630859375
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      946.5628051757812,
+      436.6230773925781,
+      960.3702392578125,
+      468.9552917480469
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1211,
+      460,
+      1239,
+      511
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      857.9183349609375,
+      388.6776123046875,
+      877.0616455078125,
+      420.80712890625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 8,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1196.521728515625,
+      396.0750732421875,
+      1213.657470703125,
+      448.8776550292969
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 8,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      733.9593505859375,
+      710.5473022460938,
+      762.250244140625,
+      780.9331665039062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 5,
+    "pred_id": null,
+    "bbox": [
+      783.0992431640625,
+      530.2534790039062,
+      804.6844482421875,
+      578.0548095703125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 2,
+    "pred_id": null,
+    "bbox": [
+      1693.5997314453125,
+      446.05462646484375,
+      1716.8006591796875,
+      484.6505126953125
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 3,
+    "pred_id": null,
+    "bbox": [
+      436.91668701171875,
+      473.9505615234375,
+      454.7696533203125,
+      516.2404174804688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 1,
+    "pred_id": null,
+    "bbox": [
+      753.0213012695312,
+      551.5667724609375,
+      770.3206787109375,
+      597.3180541992188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 15,
+    "pred_id": null,
+    "bbox": [
+      1334.847412109375,
+      497.4870300292969,
+      1359.9976806640625,
+      541.6806030273438
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 7,
+    "pred_id": null,
+    "bbox": [
+      1533.323486328125,
+      618.3402709960938,
+      1563.4820556640625,
+      667.8338012695312
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 8,
+    "pred_id": null,
+    "bbox": [
+      1327.0086669921875,
+      631.901611328125,
+      1347.6497802734375,
+      686.7316284179688
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 16,
+    "pred_id": null,
+    "bbox": [
+      1196.939697265625,
+      518.7063598632812,
+      1213.710693359375,
+      562.2554321289062
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 11,
+    "pred_id": null,
+    "bbox": [
+      1246.731201171875,
+      541.47705078125,
+      1267.1156005859375,
+      586.9762573242188
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 20,
+    "pred_id": null,
+    "bbox": [
+      1280.1640625,
+      432.48486328125,
+      1298.8349609375,
+      467.4694519042969
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 9,
+    "pred_id": null,
+    "bbox": [
+      954.6559448242188,
+      488.21368408203125,
+      974.0383911132812,
+      527.5733032226562
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 19,
+    "pred_id": null,
+    "bbox": [
+      1210,
+      460,
+      1239,
+      511
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 14,
+    "pred_id": null,
+    "bbox": [
+      850.6494750976562,
+      642.35595703125,
+      874.6117553710938,
+      694.4674072265625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 6,
+    "pred_id": null,
+    "bbox": [
+      1006.777587890625,
+      433.4208068847656,
+      1024.072021484375,
+      469.5954895019531
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 10,
+    "pred_id": null,
+    "bbox": [
+      1176.6361083984375,
+      438.7169494628906,
+      1193.1060791015625,
+      470.60943603515625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 13,
+    "pred_id": null,
+    "bbox": [
+      949.0545654296875,
+      434.92730712890625,
+      962.5003662109375,
+      469.8837890625
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 18,
+    "pred_id": null,
+    "bbox": [
+      1199.0341796875,
+      410.48016357421875,
+      1214.0987548828125,
+      448.9705810546875
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FN",
+    "frame": 9,
+    "gt_id": 17,
+    "pred_id": null,
+    "bbox": [
+      856,
+      388,
+      876,
+      423
+    ]
+  },
+  {
+    "mode": "tracking",
+    "clip": "gladbach_test",
+    "kind": "FP",
+    "reason": "other",
+    "frame": 9,
+    "gt_id": null,
+    "pred_id": 5,
+    "bbox": [
+      735.507568359375,
+      713.2515258789062,
+      762.8552856445312,
+      781.4911499023438
+    ]
+  }
+]
