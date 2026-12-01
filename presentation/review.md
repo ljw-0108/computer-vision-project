@@ -1,6 +1,6 @@
 # 검수 결과 — 축구 경기 영상 선수 추적 및 움직임 분석 발표자료
 
-- 대상 파일: `football_tracking_final.pptx` (본문 12장 + 부록 4장 = 16장; 3차 수정에서 부록 C·D·E·G·H 삭제), PDF 미리보기 `football_tracking_final.pdf`
+- 대상 파일: `football_tracking_final.pptx` (본문 13장 + 부록 4장 = 17장; 3차에서 부록 축소, 4차에서 Figure 1·TikZ 구조도·AI 활용 공개 슬라이드 반영), PDF 미리보기 `football_tracking_final.pdf`
 - 근거 저장소: github.com/ljw-0108/computer-vision-project, `main` 커밋 `8248e4b` (2026-11-30 05:08 UTC), 이번 세션에서 클론해 직접 읽음
 - 직접 읽은 파일: `final-report.md`, `results/final/{comparison.csv, run_0~4/metrics.json·run.json, training_history.csv, training_plan.json, training_completed.json, training_audit.json, full_video_validation.json, submission_checks.json, full_videos/*/positions.csv, README.md}`, `experiments/manual-pilot/{dataset_summary.json, training_runs.json, verified-run.json, annotations.json(클립 메타), README.md}`, `docs/FINETUNING_PILOT.md`, `docs/GRAPH_GUIDE.md`, `assets/final/*` 전체 이미지, `demo_30s.mp4`(ffprobe)
 
@@ -64,3 +64,14 @@
 - **박스 단위 라벨 정확성**: AI인 제가 다시 보는 것은 독립 검수가 될 수 없으므로 판단하지 않음.
 - **실제 PowerPoint 표시·영상 재생**: 이 환경에 PowerPoint가 없음. 발표 PC에서 11장 영상 재생을 한 번 확인할 것. 재생되지 않으면 부록 C의 정지 화면과 링크를 사용.
 - **발표 시간**: 3차에서 2·6·12장 대본을 줄여 분당 360음절 기준 약 7분 30초(380음절이면 약 7분)로 추정. 실제 낭독 측정은 발표자가 직접 해야 함.
+
+## 4. 4차 수정 — 평가표 기준 반영 (2026-12-01)
+
+| 평가 항목 | 반영 내용 | 확인 방법 | 남은 한계 |
+|---|---|---|---|
+| 대표 이미지 | CVPR Figure 1 형식의 teaser를 새로 만들어 보고서 맨 위와 1장에 사용: (a) 파일럿 라벨 (b) 기준선 (c) 파인튜닝 (d)(e) 탐지 FN·FP | 막대 수치를 `comparison.csv`와 대조(23/134/23/185/185, 52/51/52/1,178/635). 저장소의 `.tex`와 크롭 스크립트로 다시 빌드해 커밋한 PNG와 픽셀 단위로 같음을 확인 | (a)~(c) 이미지는 frame 0 한 장, 수치는 10프레임 합계라는 점을 캡션에 명시 |
+| 아키텍처 다이어그램 | TikZ로 (A) 파인튜닝 (B) 추론 (C) 평가 3개 경로를 그려 보고서 3.1절의 mermaid 그림을 대체하고 4장에도 사용 | 각 상자를 `football_final/`의 실제 함수(`pitch_keep`의 HSV 320×180·발점·fail-open, `run`의 고정 ByteTrack·ReID 거부, `train`의 갱신 검사, `compare`의 설정 불일치 거부)와 대조 | 4장 화면에서 그림 안 작은 글자(화살표 라벨)는 약 8pt 수준 |
+| 창의성·차별성 | 4장 하단에 참고 프로젝트·중간 구현 대비 차별점 한 줄 추가 | 보고서 2.2·3.2절 문장 범위 안에서만 서술 | 참고 프로젝트가 정답 기반 평가를 했는지는 확인하지 않아 언급하지 않음 |
+| 목표 구체성 | 2장 목표에 “보조: 탐지+추적 FPS(CPU) 기록”, 5장 지표에 처리 FPS 정의 추가 | FPS 목표치는 원래 없었으므로 ‘기록’으로만 표기 | — |
+| AI 활용 공개·검수 과정·본인 이해도 | 결론 바로 뒤 13장 신설(부록은 그 뒤 질문 대응용) | 코드·실험·보고서의 AI 사용 정도(약 절반, 설계·판단은 본인)는 발표자 답변으로 작성. 라벨 검수자(Codex)는 `annotations.json` 기록, 검수 근거는 이 문서와 pytest 재실행 결과 | 본인 이해도는 슬라이드로 증명할 수 없어 질의응답에서 설명할 설계 이유 4개로 정리 |
+| 발표 시간 | 13장 추가 후 3·5·11장 노트 축약 | 노트 글자 수 기준 분당 360음절 약 7분 53초, 380음절 약 7분 29초 | 실제 낭독 측정 필요 |

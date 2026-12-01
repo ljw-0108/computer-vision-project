@@ -1,0 +1,82 @@
+% System architecture (CVPR-style TikZ) for final-report.md
+% Every box maps to code in football_final/: data.prepare/export_yolo, detector.Detector + pitch_keep,
+% experiment.run (BYTETracker), experiment.train (update audit), evaluate.evaluate/compare, workflow.analyze_video.
+% Build: pdflatex architecture.tex
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\definecolor{ink}{HTML}{1B2420}
+\definecolor{mute}{HTML}{5F6B66}
+\definecolor{inf}{HTML}{1F6F99}
+\definecolor{trn}{HTML}{C77C0E}
+\definecolor{evl}{HTML}{8E5BB5}
+\definecolor{keep}{HTML}{2E7D5B}
+\definecolor{bad}{HTML}{C0392B}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\scriptsize, ink, >={Stealth[length=2.2mm]},
+  box/.style={draw=#1, fill=#1!8, rounded corners=2pt, line width=0.7pt, align=center,
+              minimum height=1.05cm, inner sep=3pt},
+  title/.style={font=\scriptsize\bfseries},
+  lane/.style={draw=#1!60, dashed, rounded corners=4pt, inner sep=5pt, fill=#1!3},
+  lanelabel/.style={font=\scriptsize\bfseries, text=#1, anchor=south west, inner sep=1pt},
+  flow/.style={->, line width=0.8pt, draw=ink!80},
+]
+% ---------------- (1) fine-tuning lane (top) ----------------
+\node[box=trn, text width=2.55cm] (lab) at (1.45,2.45)
+  {{\bfseries Pilot labels}\\train 6 img / 123 players\\val 2 img / 40 players};
+\node[box=trn, text width=2.55cm] (exp) at (4.55,2.45)
+  {{\bfseries YOLO export}\\review-gated\\test clip excluded};
+\node[box=trn, text width=3.35cm] (ft) at (8.15,2.45)
+  {{\bfseries Fine-tune YOLO11s}\\COCO head kept, class 0 = player\\freeze 10 · AdamW 1e-3 · nbs=batch=2};
+\node[box=trn, text width=3.0cm] (aud) at (11.95,2.45)
+  {{\bfseries Update audit}\\optimizer updates \textgreater{} 0\\and changed tensors \textgreater{} 0,\\else reject};
+\node[box=trn, text width=2.55cm, align=center] (pt) at (15.55,2.45)
+  {{\bfseries best.pt}\\18 updates, 154 tensors\\{\color{bad}candidate only}};
+\draw[flow] (lab) -- (exp); \draw[flow] (exp) -- (ft); \draw[flow] (ft) -- (aud); \draw[flow] (aud) -- (pt);
+
+% ---------------- (2) inference lane (middle) ----------------
+\node[box=inf, text width=2.35cm] (mp4) at (1.35,0)
+  {{\bfseries Raw MP4}\\1920$\times$1080, 25 FPS\\3 clips $\times$ 750 frames};
+\node[box=inf, text width=2.35cm] (dec) at (4.3,0)
+  {{\bfseries Decode + hash}\\OpenCV frames\\SHA-256 recorded};
+\node[box=inf, text width=2.55cm, line width=1.5pt] (det) at (7.35,0)
+  {{\bfseries Swappable detector}\\YOLO11s / YOLOv8s /\\fine-tuned{} \;(conf 0.1,\\NMS 0.7, 640, CPU)};
+\node[box=inf, text width=2.55cm] (gate) at (10.45,0)
+  {{\bfseries Pitch gate (opt.)}\\HSV mask 320$\times$180,\\foot point; fail-open};
+\node[box=inf, text width=2.35cm] (trk) at (13.45,0)
+  {{\bfseries Fixed ByteTrack}\\same YAML for all\\no appearance ReID};
+\node[box=inf, text width=2.35cm] (out) at (16.25,0)
+  {{\bfseries Outputs}\\video · tracks.csv\\positions · heatmap (px)};
+\draw[flow] (mp4) -- (dec); \draw[flow] (dec) -- (det); \draw[flow] (det) -- (gate);
+\draw[flow] (gate) -- (trk); \draw[flow] (trk) -- (out);
+% fine-tuned weights plug into the detector slot
+\draw[flow, dashed, draw=trn] (pt.south) -- ++(0,-0.5) -| node[pos=0.25, below, font=\tiny, text=trn]{fine-tuned weights plug into the same slot} (det.north);
+
+% ---------------- (3) evaluation lane (bottom) ----------------
+\node[box=evl, text width=3.0cm] (gt) at (5.6,-2.55)
+  {{\bfseries Test labels}\\08fd33\_0, frames 0--9 (0.4 s)\\200 player obs. (20 IDs)};
+\node[box=evl, text width=4.8cm] (match) at (11.55,-2.55)
+  {{\bfseries IoU $\geq$ 0.5 one-to-one matching}\\detections.csv \emph{and} tracks.csv scored separately\\$\Rightarrow$ detection FN/FP vs.\ tracking FN, IDSW};
+\node[box=evl, text width=2.6cm] (dec2) at (15.95,-2.55)
+  {{\bfseries compare()}\\rejects mismatched\\inputs/settings/versions\\{\color{keep}$\Rightarrow$ keep YOLO11s}};
+\draw[flow] (gt) -- (match);
+\draw[flow, draw=evl] (gate.south) -- node[right, font=\tiny, text=evl, pos=0.45]{detections} (gate.south |- match.north);
+\draw[flow, draw=evl] (trk.south) -- node[right, font=\tiny, text=evl, pos=0.45]{tracks} (trk.south |- match.north);
+\draw[flow] (match) -- (dec2);
+
+% ---------------- lane frames ----------------
+\begin{scope}[on background layer]
+  \node[lane=trn, fit=(lab)(pt)] (L1) {};
+  \node[lane=inf, fit=(mp4)(out)] (L2) {};
+  \node[lane=evl, fit=(gt)(dec2)] (L3) {};
+\end{scope}
+\node[lanelabel=trn] at (L1.north west) {(A) Fine-tuning pilot (offline)};
+\node[lanelabel=inf, anchor=north west] at (L2.south west) {(B) Inference / video analysis \;--- final default: pretrained YOLO11s};
+\node[lanelabel=evl] at (L3.north west) {(C) Controlled evaluation on AI-reviewed pilot labels};
+\end{tikzpicture}
+\end{document}

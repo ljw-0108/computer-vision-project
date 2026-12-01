@@ -1,0 +1,68 @@
+% Figure 1 (CVPR-style teaser) for final-report.md
+% Build: pdflatex teaser.tex  (needs the three p_*.jpg crops made from assets/final/*.jpg)
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17, every axis/.append style={/pgf/number format/assume math mode=true}}
+\usetikzlibrary{positioning,calc}
+\definecolor{base}{HTML}{2E7D5B}
+\definecolor{bad}{HTML}{C0392B}
+\definecolor{fpc}{HTML}{8E5BB5}
+\definecolor{v8}{HTML}{1F6F99}
+\definecolor{ink}{HTML}{1B2420}
+\definecolor{mute}{HTML}{5F6B66}
+
+\begin{document}
+\begin{tikzpicture}[font=\footnotesize]
+  \def\pw{5.6cm}
+  % ---------------- image row ----------------
+  \node[anchor=north west, inner sep=0pt] (a) at (0,0) {\includegraphics[width=\pw]{p_gt.jpg}};
+  \node[anchor=north west, inner sep=0pt] (b) at (5.85,0) {\includegraphics[width=\pw]{p_baseline.jpg}};
+  \node[anchor=north west, inner sep=0pt] (c) at (11.7,0) {\includegraphics[width=\pw]{p_finetune.jpg}};
+  \draw[base, line width=1.6pt] (b.south west) rectangle (b.north east);
+  \draw[bad, line width=1.6pt] (c.south west) rectangle (c.north east);
+
+  \node[anchor=north west, align=left, text width=\pw, inner sep=0pt] at ($(a.south west)+(0,-0.12)$)
+    {\textbf{(a) Input + pilot labels}\\[1pt]{\color{mute}AI-reviewed (not human GT); green = player}};
+  \node[anchor=north west, align=left, text width=\pw, inner sep=0pt] at ($(b.south west)+(0,-0.12)$)
+    {\textbf{\color{base}(b) Pretrained YOLO11s --- kept}\\[1pt]{\color{mute}10-frame totals: FN 23, FP 52, IDSW 0}};
+  \node[anchor=north west, align=left, text width=\pw, inner sep=0pt] at ($(c.south west)+(0,-0.12)$)
+    {\textbf{\color{bad}(c) Fine-tuned YOLO11s --- rejected}\\[1pt]{\color{mute}10-frame totals: FN 185, FP 1{,}178, IDSW 0}};
+
+  % ---------------- bar charts ----------------
+  \begin{axis}[name=fn, at={(0.9cm,-3.75cm)}, anchor=north west,
+      width=8.6cm, height=3.6cm, ybar, bar width=9pt, ymin=0, ymax=215,
+      symbolic x coords={11s,8s,11s+gate,FT,FT+gate}, xtick={11s,8s,11s+gate,FT,FT+gate},
+      xticklabels={YOLO11s,YOLOv8s,11s+gate,Fine-tuned,FT+gate},
+      x tick label style={font=\scriptsize}, y tick label style={font=\scriptsize},
+      ylabel={missed players (FN)}, ylabel style={font=\scriptsize},
+      nodes near coords, nodes near coords style={font=\scriptsize, text=ink},
+      axis lines*=left, ymajorgrids, grid style={gray!20}, enlarge x limits=0.14,
+      title={\textbf{(d) Detection FN, same 10 frames / 200 player obs.}}, title style={font=\footnotesize, yshift=-2pt}]
+    \addplot[fill=base, draw=none, bar shift=0pt] coordinates {(11s,23)};
+    \addplot[fill=v8, draw=none, bar shift=0pt] coordinates {(8s,134)};
+    \addplot[fill=base!55, draw=none, bar shift=0pt] coordinates {(11s+gate,23)};
+    \addplot[fill=bad, draw=none, bar shift=0pt] coordinates {(FT,185)};
+    \addplot[fill=bad!55, draw=none, bar shift=0pt] coordinates {(FT+gate,185)};
+  \end{axis}
+  \begin{axis}[name=fp, at={(10.2cm,-3.75cm)}, anchor=north west,
+      width=8.6cm, height=3.6cm, ybar, bar width=9pt, ymin=0, ymax=1350,
+      symbolic x coords={11s,8s,11s+gate,FT,FT+gate}, xtick={11s,8s,11s+gate,FT,FT+gate},
+      xticklabels={YOLO11s,YOLOv8s,11s+gate,Fine-tuned,FT+gate},
+      x tick label style={font=\scriptsize}, y tick label style={font=\scriptsize},
+      ylabel={false positives (FP)}, ylabel style={font=\scriptsize},
+      nodes near coords, nodes near coords style={font=\scriptsize, text=ink},
+      axis lines*=left, ymajorgrids, grid style={gray!20}, enlarge x limits=0.14,
+      title={\textbf{(e) Detection FP, same frames and thresholds}}, title style={font=\footnotesize, yshift=-2pt}]
+    \addplot[fill=base, draw=none, bar shift=0pt] coordinates {(11s,52)};
+    \addplot[fill=v8, draw=none, bar shift=0pt] coordinates {(8s,51)};
+    \addplot[fill=base!55, draw=none, bar shift=0pt] coordinates {(11s+gate,52)};
+    \addplot[fill=bad, draw=none, bar shift=0pt] coordinates {(FT,1178)};
+    \addplot[fill=bad!55, draw=none, bar shift=0pt] coordinates {(FT+gate,635)};
+  \end{axis}
+\end{tikzpicture}
+\end{document}

@@ -219,3 +219,9 @@ __marimo__/
 
 # Local final-project data, models and experiment artifacts (never ground truth by default)
 /local/
+
+# LaTeX figure build intermediates
+assets/final/figures/p_*.jpg
+assets/final/figures/*.aux
+assets/final/figures/*.log
+assets/final/figures/*.pdf
