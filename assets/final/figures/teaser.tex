@@ -1,68 +1,98 @@
-% Figure 1 (CVPR-style teaser) for final-report.md
-% Build: pdflatex teaser.tex  (needs the three p_*.jpg crops made from assets/final/*.jpg)
+% Figure 1 (CVPR-style teaser) for final-report.md.
+% Build: python assets/final/figures/make_figure_assets.py  (repo root), then pdflatex teaser.tex here.
+% All pixels and numbers come from repository files: see make_figure_assets.py and results/final/comparison.csv.
 \documentclass[border=4pt]{standalone}
 \usepackage[T1]{fontenc}
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
-\usepackage{graphicx}
+\usepackage{graphicx,pifont}
 \usepackage{tikz}
-\usepackage{pgfplots}
-\pgfplotsset{compat=1.17, every axis/.append style={/pgf/number format/assume math mode=true}}
-\usetikzlibrary{positioning,calc}
-\definecolor{base}{HTML}{2E7D5B}
-\definecolor{bad}{HTML}{C0392B}
-\definecolor{fpc}{HTML}{8E5BB5}
-\definecolor{v8}{HTML}{1F6F99}
+\usetikzlibrary{positioning,calc,arrows.meta,shadows}
 \definecolor{ink}{HTML}{1B2420}
 \definecolor{mute}{HTML}{5F6B66}
+\definecolor{keep}{HTML}{2E7D5B}
+\definecolor{bad}{HTML}{C0392B}
+\definecolor{v8}{HTML}{1F6F99}
+\definecolor{trn}{HTML}{C77C0E}
+% coverage grid states: 0 missed, 1 tracking only, 2 detection only, 3 both
+\definecolor{c0}{HTML}{C0392B}
+\definecolor{c1}{HTML}{1F6F99}
+\definecolor{c2}{HTML}{E9B44C}
+\definecolor{c3}{HTML}{2E7D5B}
+\input{grid_data.tex}
+
+\newcommand{\inset}[5]{% main node, x0,y0,x1,y1 as fractions of the image (y from top)
+  \coordinate (#1-r0) at ($(#1.north west)!#2!(#1.north east)$);
+  \coordinate (#1-r1) at ($(#1.north west)!#4!(#1.north east)$);
+  \draw[white, line width=1.1pt] ($(#1-r0)+(0,-#3*\ph)$) rectangle ($(#1-r1)+(0,-#5*\ph)$);
+  \draw[ink, line width=0.5pt, densely dashed] ($(#1-r0)+(0,-#3*\ph)$) rectangle ($(#1-r1)+(0,-#5*\ph)$);
+}
 
 \begin{document}
-\begin{tikzpicture}[font=\footnotesize]
-  \def\pw{5.6cm}
-  % ---------------- image row ----------------
-  \node[anchor=north west, inner sep=0pt] (a) at (0,0) {\includegraphics[width=\pw]{p_gt.jpg}};
-  \node[anchor=north west, inner sep=0pt] (b) at (5.85,0) {\includegraphics[width=\pw]{p_baseline.jpg}};
-  \node[anchor=north west, inner sep=0pt] (c) at (11.7,0) {\includegraphics[width=\pw]{p_finetune.jpg}};
-  \draw[base, line width=1.6pt] (b.south west) rectangle (b.north east);
-  \draw[bad, line width=1.6pt] (c.south west) rectangle (c.north east);
+\begin{tikzpicture}[font=\footnotesize, ink, >={Stealth[length=2mm]}]
+\def\pw{4.75}           % width of (b),(c) in cm
+\def\ph{1.979}          % height = pw * 500/1200
 
-  \node[anchor=north west, align=left, text width=\pw, inner sep=0pt] at ($(a.south west)+(0,-0.12)$)
-    {\textbf{(a) Input + pilot labels}\\[1pt]{\color{mute}AI-reviewed (not human GT); green = player}};
-  \node[anchor=north west, align=left, text width=\pw, inner sep=0pt] at ($(b.south west)+(0,-0.12)$)
-    {\textbf{\color{base}(b) Pretrained YOLO11s --- kept}\\[1pt]{\color{mute}10-frame totals: FN 23, FP 52, IDSW 0}};
-  \node[anchor=north west, align=left, text width=\pw, inner sep=0pt] at ($(c.south west)+(0,-0.12)$)
-    {\textbf{\color{bad}(c) Fine-tuned YOLO11s --- rejected}\\[1pt]{\color{mute}10-frame totals: FN 185, FP 1{,}178, IDSW 0}};
+% ======================= row 1 =======================
+% (a) input
+\node[anchor=north west, inner sep=0pt] (a) at (0,0) {\includegraphics[width=4.75cm]{f1_input.jpg}};
+\node[anchor=north west, align=left, text width=4.75cm, inner sep=0pt] at ($(a.south west)+(0,-0.1)$)
+  {\textbf{(a) Input}: \texttt{08fd33\_0}, frame 0\\{\color{mute}scored on 10 frames $\times$ 20 players}};
 
-  % ---------------- bar charts ----------------
-  \begin{axis}[name=fn, at={(0.9cm,-3.75cm)}, anchor=north west,
-      width=8.6cm, height=3.6cm, ybar, bar width=9pt, ymin=0, ymax=215,
-      symbolic x coords={11s,8s,11s+gate,FT,FT+gate}, xtick={11s,8s,11s+gate,FT,FT+gate},
-      xticklabels={YOLO11s,YOLOv8s,11s+gate,Fine-tuned,FT+gate},
-      x tick label style={font=\scriptsize}, y tick label style={font=\scriptsize},
-      ylabel={missed players (FN)}, ylabel style={font=\scriptsize},
-      nodes near coords, nodes near coords style={font=\scriptsize, text=ink},
-      axis lines*=left, ymajorgrids, grid style={gray!20}, enlarge x limits=0.14,
-      title={\textbf{(d) Detection FN, same 10 frames / 200 player obs.}}, title style={font=\footnotesize, yshift=-2pt}]
-    \addplot[fill=base, draw=none, bar shift=0pt] coordinates {(11s,23)};
-    \addplot[fill=v8, draw=none, bar shift=0pt] coordinates {(8s,134)};
-    \addplot[fill=base!55, draw=none, bar shift=0pt] coordinates {(11s+gate,23)};
-    \addplot[fill=bad, draw=none, bar shift=0pt] coordinates {(FT,185)};
-    \addplot[fill=bad!55, draw=none, bar shift=0pt] coordinates {(FT+gate,185)};
-  \end{axis}
-  \begin{axis}[name=fp, at={(10.2cm,-3.75cm)}, anchor=north west,
-      width=8.6cm, height=3.6cm, ybar, bar width=9pt, ymin=0, ymax=1350,
-      symbolic x coords={11s,8s,11s+gate,FT,FT+gate}, xtick={11s,8s,11s+gate,FT,FT+gate},
-      xticklabels={YOLO11s,YOLOv8s,11s+gate,Fine-tuned,FT+gate},
-      x tick label style={font=\scriptsize}, y tick label style={font=\scriptsize},
-      ylabel={false positives (FP)}, ylabel style={font=\scriptsize},
-      nodes near coords, nodes near coords style={font=\scriptsize, text=ink},
-      axis lines*=left, ymajorgrids, grid style={gray!20}, enlarge x limits=0.14,
-      title={\textbf{(e) Detection FP, same frames and thresholds}}, title style={font=\footnotesize, yshift=-2pt}]
-    \addplot[fill=base, draw=none, bar shift=0pt] coordinates {(11s,52)};
-    \addplot[fill=v8, draw=none, bar shift=0pt] coordinates {(8s,51)};
-    \addplot[fill=base!55, draw=none, bar shift=0pt] coordinates {(11s+gate,52)};
-    \addplot[fill=bad, draw=none, bar shift=0pt] coordinates {(FT,1178)};
-    \addplot[fill=bad!55, draw=none, bar shift=0pt] coordinates {(FT+gate,635)};
-  \end{axis}
+% detector slot (the only thing that changes)
+\node[draw=ink!60, densely dashed, rounded corners=3pt, minimum width=2.75cm, minimum height=2.62cm, anchor=north west] (slot) at (5.05,0) {};
+\node[anchor=north, font=\scriptsize\bfseries] at ($(slot.north)+(0,-0.08)$) {swap only the detector};
+\node[fill=keep, text=white, rounded corners=2pt, font=\scriptsize\bfseries, minimum width=2.35cm, inner sep=2.2pt] (k1) at ($(slot.north)+(0,-0.62)$) {\ding{51}\; YOLO11s (COCO)};
+\node[fill=v8, text=white, rounded corners=2pt, font=\scriptsize\bfseries, minimum width=2.35cm, inner sep=2.2pt] (k2) at ($(k1)+(0,-0.46)$) {YOLOv8s (COCO)};
+\node[fill=bad, text=white, rounded corners=2pt, font=\scriptsize\bfseries, minimum width=2.35cm, inner sep=2.2pt] (k3) at ($(k2)+(0,-0.46)$) {\ding{55}\; fine-tuned YOLO11s};
+\node[anchor=south, align=center, font=\tiny, text=mute, text width=2.6cm, inner sep=1pt] at ($(slot.south)+(0,0.06)$)
+  {fixed: pitch gate · ByteTrack\\conf 0.1 · NMS 0.7 · 640 px};
+\draw[->, line width=1pt] ($(a.east)+(0.06,0)$) -- (slot.west |- a.east);
+
+% (b) baseline and (c) fine-tuned, each with the same magnified region
+\node[anchor=north west, inner sep=0pt] (b) at (8.1,0) {\includegraphics[width=\pw cm]{p_baseline.jpg}};
+\node[anchor=north west, inner sep=0pt] (c) at (13.0,0) {\includegraphics[width=\pw cm]{p_finetune.jpg}};
+\draw[keep, line width=1.8pt] (b.south west) rectangle (b.north east);
+\draw[bad, line width=1.8pt] (c.south west) rectangle (c.north east);
+\draw[->, line width=1pt] (slot.east |- a.east) -- ($(b.west |- a.east)+(-0.06,0)$);
+% magnified insets (region x 0.433-0.767, y 0.04-0.52 of the crop), placed lower right
+\inset{b}{0.433}{0.04}{0.767}{0.52}
+\inset{c}{0.433}{0.04}{0.767}{0.52}
+\node[anchor=south west, inner sep=0pt, draw=white, line width=1.2pt] (bz) at ($(b.south west)+(0.07,0.07)$) {\includegraphics[width=1.95cm]{f1_zoom_base.jpg}};
+\node[anchor=south west, inner sep=0pt, draw=white, line width=1.2pt] (cz) at ($(c.south west)+(0.07,0.07)$) {\includegraphics[width=1.95cm]{f1_zoom_ft.jpg}};
+\node[anchor=north west, font=\tiny\bfseries, text=white, inner sep=1pt] at (bz.north west) {zoom of dashed box};
+\node[anchor=north west, font=\tiny\bfseries, text=white, inner sep=1pt] at (cz.north west) {zoom of dashed box};
+% badges
+\node[anchor=north west, fill=white, fill opacity=0.88, text opacity=1, rounded corners=2pt, font=\scriptsize\bfseries, text=keep, inner sep=2pt] at ($(b.north west)+(0.08,-0.08)$) {\ding{51} kept as final default};
+\node[anchor=north west, fill=white, fill opacity=0.88, text opacity=1, rounded corners=2pt, font=\scriptsize\bfseries, text=bad, inner sep=2pt] at ($(c.north west)+(0.08,-0.08)$) {\ding{55} rejected};
+\node[anchor=north west, align=left, text width=\pw cm, inner sep=0pt] at ($(b.south west)+(0,-0.1)$)
+  {\textbf{\color{keep}(b) Pretrained YOLO11s}\\{\color{mute}FN 23 \;·\; FP 52 \;·\; recall 88.5\%}};
+\node[anchor=north west, align=left, text width=\pw cm, inner sep=0pt] at ($(c.south west)+(0,-0.1)$)
+  {\textbf{\color{bad}(c) Fine-tuned YOLO11s}\\{\color{mute}FN 185 \;·\; FP 1{,}178 \;·\; recall 7.5\%}};
+
+% ======================= row 2: coverage grids =======================
+\def\cw{0.232}\def\ch{0.17}
+\newcommand{\coverage}[5]{% name, x offset, grid macro, title, subtitle
+  \begin{scope}[shift={(#2,-3.55)}]
+    \node[anchor=south west, inner sep=0pt, font=\footnotesize\bfseries] at (0,0.12) {#4};
+    \foreach \f/\g/\s in #3 {
+      \fill[c\s] ({(\g-1)*\cw},{-\f*\ch}) rectangle ++(\cw-0.03,-\ch+0.03);
+    }
+    \node[anchor=north west, inner sep=0pt, font=\scriptsize, text=mute] at (0,{-10*\ch-0.08}) {#5};
+  \end{scope}}
+\coverage{base}{0}{\gridbase}{\color{keep}YOLO11s}{det.\ FN 23 \;·\; track FN 62 \;·\; FP 52}
+\coverage{veight}{5.05}{\gridveight}{\color{v8}YOLOv8s}{det.\ FN 134 \;·\; track FN 162 \;·\; FP 51}
+\coverage{ft}{10.1}{\gridft}{\color{bad}Fine-tuned YOLO11s}{det.\ FN 185 \;·\; track FN 194 \;·\; FP 1{,}178}
+% axes hints
+\node[anchor=east, font=\scriptsize, text=mute, rotate=90, anchor=south] at (-0.08,{-3.55-5*\ch}) {frame 0$\to$9};
+\node[anchor=south east, font=\scriptsize, text=mute, inner sep=0pt] at (4.62,-3.43) {20 players (GT ID 1--20) $\to$};
+% legend
+\begin{scope}[shift={(15.35,-3.55)}, font=\scriptsize]
+  \node[anchor=south west, font=\footnotesize\bfseries, inner sep=0pt] at (0,0.12) {(d) per player, per frame};
+  \foreach \s/\t [count=\i] in {3/{detected + tracked}, 2/{detected, not tracked}, 1/{tracked only}, 0/{missed}} {
+    \fill[c\s] (0,{-(\i-1)*0.4}) rectangle ++(0.3,-0.26);
+    \node[anchor=west, inner sep=0pt] at (0.4,{-(\i-1)*0.4-0.13}) {\t};
+  }
+\end{scope}
 \end{tikzpicture}
 \end{document}

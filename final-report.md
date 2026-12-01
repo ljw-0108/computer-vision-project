@@ -4,7 +4,7 @@
 
 ![Figure 1. 같은 평가 프레임에서 기준선과 파인튜닝 모델 비교](assets/final/figure1_teaser.png)
 
-**Figure 1.** 탐지 모듈만 바꾸고 나머지 조건을 고정했을 때의 핵심 결과. (a)~(c)는 test 영상 `08fd33_0` frame 0의 같은 경기장 영역이다. (a) YOLOv8s 후보를 AI 도구로 시각 검수한 파일럿 라벨(초록 선수, 주황 심판, 보라 기타). (b) 사전학습 YOLO11s 기준선의 탐지 결과로, 최종 기본 모델로 유지했다. (c) optimizer 갱신을 확인한 파인튜닝 YOLO11s는 관중석·광고판 쪽 배경 오탐이 크게 늘고 선수 대부분을 놓쳐 채택하지 않았다. (b)(c)의 오류 표시는 초록 GT, 파랑 예측, 빨강 FN, 보라 FP다. (d)(e)는 같은 10프레임(0.4초)·선수 관측 200개, conf 0.1, IoU ≥ 0.5 일대일 매칭으로 센 탐지 FN·FP이며, (b)(c) 아래 수치도 10프레임 합계다. mAP가 아니며 다른 경기로의 일반화 성능을 뜻하지 않는다. 그림 소스: `assets/final/figures/teaser.tex`.
+**Figure 1.** 탐지 모듈만 바꾸고 나머지 조건을 고정했을 때의 핵심 결과. (a) test 영상 `08fd33_0`의 frame 0 원본(경기장 부분). 가운데 상자처럼 **탐지기만 교체**하고 잔디 영역 필터·ByteTrack·conf 0.1·NMS 0.7·640 px는 모든 변형에서 같다. (b) 사전학습 YOLO11s는 최종 기본 모델로 유지했고, (c) optimizer 갱신을 확인한 파인튜닝 YOLO11s는 배경 오탐이 크게 늘고 선수 대부분을 놓쳐 채택하지 않았다. (b)(c)의 오류 표시는 초록 GT, 파랑 예측, 빨강 FN, 보라 FP이며, 왼쪽 아래 확대창은 점선 상자를 같은 위치에서 확대한 것이다. (d) 선수 20명(가로, GT ID 1~20) × 10프레임(세로)의 칸마다 해당 선수가 탐지·추적 모두에서 매칭됐는지(초록), 탐지만 됐는지(노랑), 추적만 됐는지(파랑), 둘 다 놓쳤는지(빨강)를 `results/final/run_*/associations.csv`에서 그대로 칠했다. 빨강+파랑 칸 수가 탐지 FN, 빨강+노랑 칸 수가 추적 FN과 일치한다(예: YOLO11s 23·62, 파인튜닝 185·194). 모든 수치는 같은 10프레임(0.4초)·선수 관측 200개, IoU ≥ 0.5 일대일 매칭 기준이며 AI 검수 파일럿 라벨을 정답으로 사용했다. mAP가 아니며 다른 경기로의 일반화 성능을 뜻하지 않는다. 그림 소스: `assets/final/figures/teaser.tex`, `make_figure_assets.py`.
 
 # 1. 프로젝트 개요
 
@@ -51,7 +51,7 @@
 
 ![Figure 2. 파인튜닝·추론·평가 경로를 분리한 시스템 구조](assets/final/architecture_tikz.png)
 
-**Figure 2.** 시스템 구조(TikZ). **(A) 파인튜닝 파일럿:** 검수한 train 6장·val 2장 라벨만 YOLO 형식으로 내보내고(test 제외), COCO 분류부를 유지한 채 class 0을 선수 대상으로 YOLO11s를 미세조정한다. optimizer 갱신 수와 바뀐 파라미터 텐서 수가 모두 0보다 클 때만 `best.pt`를 후보로 인정한다. **(B) 추론·영상 분석:** 굵게 표시한 탐지 모듈만 YOLO11s·YOLOv8s·파인튜닝 가중치로 교체하고, 선택적 잔디 영역 필터와 ByteTrack 설정은 모든 변형에서 같다. **(C) 통제된 평가:** 필터 후 탐지 결과(`detections.csv`)와 추적 결과(`tracks.csv`)를 각각 AI 검수 파일럿 라벨과 IoU ≥ 0.5로 일대일 매칭해 탐지 FN/FP와 추적 FN·IDSW를 구분하고, 입력·설정·버전이 다른 실행끼리의 비교는 거부한다. 각 상자는 `football_final/`의 `data.prepare`·`export_yolo`, `detector.Detector`·`pitch_keep`, `experiment.run`·`train`, `evaluate.evaluate`·`compare`, `workflow.analyze_video`에 대응한다. 그림 소스: `assets/final/figures/architecture.tex`.
+**Figure 2.** 시스템 구조(TikZ). 그림 속 이미지와 그래프는 모두 실제 실행 결과다. **(A) 파인튜닝 파일럿:** 검수한 train 6장·val 2장 라벨만 내보내고(test 제외), COCO 분류부를 유지한 채 class 0을 선수 대상으로 YOLO11s를 미세조정한다(빗금은 동결한 앞 10개 모듈). 갱신 검사 막대는 `training_runs.json`의 optimizer 갱신 수로, nbs 64 설정의 중간 실험 2건은 0회라 무효 처리했고 최종 실험은 18회 갱신·텐서 154개 변경을 확인한 뒤에만 `best.pt`를 후보로 인정했다. **(B) 추론·영상 분석:** 탐지 모듈만 YOLO11s·YOLOv8s·파인튜닝 가중치로 교체한다. 영역 필터 그림은 프로젝트의 `pitch_keep` 함수를 frame 0에 그대로 실행한 결과로, 파인튜닝 탐지 129개 중 72개(초록)가 남고 57개(빨강)가 제거되며 저장된 `run_4` 결과와 129개 모두 일치한다. ByteTrack 그래프는 기준선 `run_0/tracks.csv`의 프레임별 예측 ID이고, 출력 히트맵은 원본 화면 픽셀 좌표다(경기장 좌표 아님). **(C) 통제된 평가:** 필터 후 탐지 결과와 추적 결과를 각각 IoU ≥ 0.5로 일대일 매칭해 탐지 FN/FP와 추적 FN·IDSW를 구분하고, 입력·설정·버전이 다른 실행끼리의 비교는 거부한다. 각 상자는 `football_final/`의 `data.prepare`·`export_yolo`, `detector.Detector`·`pitch_keep`, `experiment.run`·`train`, `evaluate.evaluate`·`compare`, `workflow.analyze_video`에 대응한다. 그림 소스: `assets/final/figures/architecture.tex`, `make_figure_assets.py`.
 
 ## 3.2. 모델 및 핵심 알고리즘
 

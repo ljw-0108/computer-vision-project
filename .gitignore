@@ -225,3 +225,5 @@ assets/final/figures/p_*.jpg
 assets/final/figures/*.aux
 assets/final/figures/*.log
 assets/final/figures/*.pdf
+assets/final/figures/f1_*.jpg
+assets/final/figures/a_*.jpg
