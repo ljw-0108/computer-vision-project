@@ -4,7 +4,7 @@
 
 - [실제 파인튜닝 결과·한계](docs/FINETUNING_PILOT.md)
 - [현재 구현·데이터 점검](docs/REPOSITORY_AUDIT.md)
-- [11월 30일 마감 기준 실험 계획과 평가 규칙](docs/EXPERIMENT_PLAN.md)
+- [12월 1일 마감 기준 실험 계획과 평가 규칙](docs/EXPERIMENT_PLAN.md)
 - [최종 실험 실행 방법](football_final/README.md)
 - [실행 검증 결과와 남은 작업](docs/VALIDATION.md)
 - [그래프 축·단위·색상과 해석](docs/GRAPH_GUIDE.md)
@@ -12,7 +12,7 @@
 
 원본 영상 3개를 확보해 AI 시각 검수 파일럿 라벨(학습 6장·검증 2장·평가 10프레임)로 실제 파인튜닝했습니다. 이 소규모 실험에서는 성능이 악화되어 개선 모델로 채택하지 않습니다. 공식 벤치마크 정답이나 독립적인 사람 검수는 아직 확보하지 못했습니다. 카메라 이동이 포함된 화면 좌표 히트맵은 실제 경기장 활동 영역이 아닙니다.
 
-## 최종 제출판 — 2026-11-30 마감
+## 최종 제출판 — 2026-12-01 마감
 
 [교수님 양식에 맞춘 최종보고서](final-report.md) · [실제 수치와 오류 근거](results/final/README.md)
 

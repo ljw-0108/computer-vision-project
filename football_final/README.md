@@ -152,4 +152,4 @@ python -m football_final analyze-video --video local/acquisition/08fd33_0.mp4 --
 
 선택 ID는 기본적으로 관측 수가 많은 예측 ID다. 실제 선수나 끝까지 같은 인물임이 보장되지 않는다. 원본 전체 입력에 자동 생성하는 manifest는 모두 미검수 상태이며, 그래프·통계가 생성돼도 정확도 평가를 했다고 표시하지 않는다. `positions.csv`의 시간·발점 좌표와 `metadata.json`은 기존 `query_track.py`와 호환된다.
 
-제출 문서는 [최종보고서](../final-report.md), 표·오류 이벤트·학습 증거는 [제출 결과](../results/final/)에 있다. 프로젝트 마감은 **2026-11-30**이다.
+제출 문서는 [최종보고서](../final-report.md), 표·오류 이벤트·학습 증거는 [제출 결과](../results/final/)에 있다. 프로젝트 마감은 **2026-12-01**이다.
